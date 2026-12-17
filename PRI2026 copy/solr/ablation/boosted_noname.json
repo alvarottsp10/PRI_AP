@@ -1,0 +1,12 @@
+{
+  "name": "boosted_noname",
+  "core": "games_english",
+  "description": "Ablation: boosted with the name weight lowered from 3 to 1",
+  "params": {
+    "defType": "edismax",
+    "qf": "name tags_text^2 genres_text description wiki_gameplay wiki_plot wiki_lead^0.5",
+    "pf": "description^2 tags_text^2",
+    "fl": "id,name,score",
+    "rows": 10
+  }
+}

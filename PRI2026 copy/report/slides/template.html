@@ -1,0 +1,247 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>GameFinder M3</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  @page { size: 1440px 810px; margin: 0; }
+  :root { --bg:#f4f6fa; --navy:#1b2540; --text:#4a5568; --muted:#6b7689; --blue:#2a78d6;
+          --light:#dbe6f4; --card:#fff; --line:#e3e7ee; --ok:#2a9d6f; --bad:#d1495b; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); font-family: 'DM Sans', sans-serif; color: var(--navy); }
+  .slide { width:1440px; height:810px; padding:80px 96px 0; position:relative; overflow:hidden;
+           page-break-after:always; background:var(--bg); }
+  h1 { font-size:52px; font-weight:700; margin-bottom:34px; letter-spacing:-0.5px; }
+  h1 .tag { font-size:20px; color:var(--blue); background:var(--light); border-radius:8px; padding:5px 12px;
+            vertical-align:middle; margin-left:14px; font-weight:700; letter-spacing:0; }
+  .kicker { font-size:18px; color:var(--blue); font-weight:700; letter-spacing:1px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:24px 28px; }
+  .card.dark { background:var(--navy); border-color:var(--navy); color:#fff; }
+  .card h3 { font-size:28px; font-weight:700; margin-bottom:10px; }
+  .card p { font-size:22px; color:var(--text); line-height:1.5; }
+  .card.dark p { color:#c9d2e3; }
+  .big { font-size:60px; font-weight:700; color:var(--blue); line-height:1; }
+  .small { font-size:20px; color:var(--muted); margin-top:8px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .grid3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px; }
+  .mono { font-family:'DM Mono', monospace; }
+  .note { font-size:22px; color:var(--text); margin-top:24px; line-height:1.45; }
+  .take { background:var(--navy); color:#fff; border-radius:12px; padding:18px 26px; font-size:22px; margin-top:22px; line-height:1.45; }
+  .title-slide { padding:0; display:flex; }
+  .title-slide .left { background:var(--light); width:820px; height:810px; padding:96px; }
+  .title-slide h1 { font-size:96px; margin:24px 0 16px; }
+  .title-slide .sub { font-size:34px; }
+  .title-slide .authors { position:absolute; left:870px; bottom:96px; font-size:22px; line-height:1.7; }
+  .outline { display:grid; grid-template-columns:1fr 1fr; column-gap:80px; width:1000px; }
+  .outline div { font-size:28px; padding:18px 0; border-bottom:1px solid var(--line); }
+  .outline span { color:var(--blue); font-weight:700; margin-right:18px; }
+  .row { display:grid; grid-template-columns:90px 1fr 1.2fr; align-items:center; padding:18px 0;
+         border-bottom:1px solid var(--line); font-size:24px; }
+  .row .id { color:var(--blue); font-weight:700; } .row .q { font-family:'DM Mono',monospace; font-size:20px; color:var(--text); }
+  .pill { display:inline-block; font-size:16px; background:var(--light); color:var(--blue); border-radius:6px; padding:3px 9px; margin:6px 6px 0 0; font-weight:500; }
+  table.res { border-collapse:collapse; width:100%; font-size:22px; }
+  table.res th, table.res td { padding:10px 12px; text-align:right; border-bottom:1px solid var(--line); }
+  table.res th:first-child, table.res td:first-child { text-align:left; }
+  table.res thead th { color:var(--muted); font-weight:500; font-size:18px; }
+  table.res tr.final td { background:#e8f3ec; font-weight:700; }
+  .win { color:var(--blue); font-weight:700; }
+  table.grid { border-collapse:collapse; width:100%; }
+  table.grid th { font-size:22px; color:var(--blue); padding:4px 8px; text-align:left; }
+  table.grid td { white-space:nowrap; padding:6px 6px; vertical-align:top; border-bottom:1px solid var(--line); }
+  table.grid td.rl { font-size:19px; font-weight:700; vertical-align:middle; width:190px; }
+  .sq { display:inline-block; width:20px; height:20px; border-radius:4px; margin-right:2px; }
+  .sq.g { background:var(--ok); } .sq.r { background:var(--bad); }
+  .ap { font-size:14px; color:var(--muted); margin-top:2px; }
+  table.abl { border-collapse:collapse; width:100%; font-size:22px; }
+  table.abl th { color:var(--muted); font-weight:500; font-size:18px; text-align:right; padding:10px 12px; border-bottom:1px solid var(--line); }
+  table.abl th:first-child, table.abl td:first-child { text-align:left; }
+  table.abl td { padding:12px; text-align:right; border-bottom:1px solid var(--line); }
+  table.abl tr.hl td { background:#e8f3ec; font-weight:700; }
+  .up { color:var(--ok); font-weight:700; } .down { color:var(--bad); font-weight:700; } .eq { color:var(--muted); }
+  .flow { display:flex; align-items:stretch; gap:18px; }
+  .arrow { font-size:40px; color:var(--blue); font-weight:700; align-self:center; }
+  .chunk { display:inline-block; background:var(--light); border:1px solid #bcd0ea; border-radius:8px; padding:8px 12px; margin:4px 4px 0 0; font-size:17px; color:var(--navy); }
+  .chunk.best { background:#d9f0e4; border-color:var(--ok); font-weight:700; }
+  .item { display:flex; align-items:center; gap:22px; background:var(--card); border:1px solid var(--line);
+          border-radius:12px; padding:16px 26px; font-size:23px; margin-bottom:12px; }
+  .item .n { color:var(--blue); font-weight:700; font-size:25px; min-width:30px; }
+  .formula { font-family:'DM Mono',monospace; font-size:24px; background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 18px; display:inline-block; margin-top:10px; }
+  .badge { display:inline-block; width:26px; text-align:center; border-radius:5px; color:#fff; font-weight:700; font-size:15px; margin-right:8px; }
+  .badge.R { background:var(--ok); } .badge.N { background:var(--bad); }
+  table.top { border-collapse:collapse; width:100%; font-size:19px; }
+  table.top th { color:var(--muted); font-weight:500; font-size:18px; text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); }
+  table.top td { padding:7px 10px; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.55; }
+  table.top td.need { color:var(--blue); font-weight:700; font-size:21px; width:70px; }
+  table.top th.fin { color:var(--ok); font-weight:700; }
+  .shot { height:420px; overflow:hidden; border-radius:8px; }
+  .shot img { width:100%; display:block; }
+</style>
+</head>
+<body>
+
+<section class="slide title-slide">
+  <div class="left">
+    <div class="kicker">PRI · MILESTONE 3: SEARCH SYSTEM</div>
+    <h1>GameFinder</h1>
+    <div class="sub">Lexical, semantic and hybrid search of Steam games</div>
+  </div>
+  <div class="authors">Miguel Oliveira · up202208340<br>Álvaro Pacheco · up202207733</div>
+</section>
+
+<section class="slide">
+  <h1>Outline</h1>
+  <div class="outline">
+    <div><span>01</span>Milestone 2 overview</div>
+    <div><span>05</span>Results and top results</div>
+    <div><span>02</span>Extended evaluation</div>
+    <div><span>06</span>Ablation study</div>
+    <div><span>03</span>Semantic search</div>
+    <div><span>07</span>Final system and interface</div>
+    <div><span>04</span>Individual explorations</div>
+    <div><span>08</span>Conclusions</div>
+  </div>
+</section>
+
+<section class="slide">
+  <h1>Milestone 2 overview</h1>
+  <div style="display:grid;grid-template-columns:1.05fr 1fr;gap:24px">
+    <div class="card">
+      <div class="kicker" style="margin-bottom:10px">INFORMATION NEEDS</div>
+      <p><b style="color:var(--blue)">IN1</b> Relaxing games without combat</p>
+      <p><b style="color:var(--blue)">IN2</b> Cooperative survival (online)</p>
+      <p><b style="color:var(--blue)">IN3</b> Games set in feudal Japan</p>
+      <p><b style="color:var(--blue)">IN4</b> Good horror games for Linux <span class="pill" style="margin:0">+ filters</span></p>
+      <p class="small" style="margin-top:14px">{{DOCS}} Steam games, linked to Wikidata and Wikipedia</p>
+    </div>
+    <div class="card">
+      <div class="kicker" style="margin-bottom:10px">TWO SOLR SETUPS · MAP ON 69 JUDGED GAMES</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+        <div><div class="big" style="font-size:54px">{{M2_MAP_SIMPLE}}</div><div class="small"><b>simple</b>: name + description, lowercase only</div></div>
+        <div><div class="big" style="font-size:54px;color:var(--bad)">{{M2_MAP_BOOSTED}}</div><div class="small"><b>boosted</b>: + tags, genres, Wikipedia, stemming, name ×3</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="kicker" style="margin:26px 0 12px">OPEN PROBLEMS → WHAT MILESTONE 3 DOES</div>
+  <div class="item"><span class="n">1</span><span>Words differ: <i>peaceful</i> vs <i>relaxing</i>, “no combat” lost → <b>semantic search, passages, fusion</b></span></div>
+  <div class="item"><span class="n">2</span><span>Why did more fields make it worse? → <b>ablation study</b></span></div>
+  <div class="item"><span class="n">3</span><span>Small evaluation, AP not bounded by the first page → <b>larger pool, AP@10, top results</b></span></div>
+</section>
+
+<section class="slide">
+  <h1>Extended evaluation</h1>
+  <div class="flow" style="margin-bottom:22px">
+    <div class="card" style="flex:1"><div class="small" style="margin:0 0 6px">M2: 2 runs, 69 games</div><div class="big" style="font-size:46px">12 runs</div><div class="small">6 main + final (top 20), 5 ablations (top 10)</div></div>
+    <div class="arrow">→</div>
+    <div class="card" style="flex:1"><div class="big" style="font-size:46px">{{PAIRS}}</div><div class="small">pooled pairs, shuffled, blind</div></div>
+    <div class="arrow">→</div>
+    <div class="card" style="flex:1"><div class="big" style="font-size:46px">κ {{KAPPA}}</div><div class="small">human check: {{AGREE}}/{{SAMPLE}} blind sample</div></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>AP@10</h3>
+      <div class="formula">Σ<sub>i≤10</sub> rel(i)·P@i ÷ min(R, 10)</div>
+      <p style="margin-top:12px">A perfect first page gives AP@10 = 1, so P@10 = 1 ⇒ AP@10 = 1.</p></div>
+    <div class="card"><h3>Also reported</h3><p>P@5, P@10, nDCG@10, MAP@10</p><p>11-point precision–recall curves</p><p>Top results and R/N strings per need</p></div>
+  </div>
+</section>
+
+<section class="slide">
+  <h1>Semantic search <span class="tag">GROUP</span></h1>
+  <div class="flow" style="margin-bottom:24px">
+    <div class="card" style="flex:1"><div class="kicker">OFFLINE</div><h3 style="margin-top:8px">Encode every game</h3><p>all-MiniLM-L6-v2, title + description → 384-d vector</p></div>
+    <div class="arrow">→</div>
+    <div class="card" style="flex:1"><div class="kicker">PER QUERY</div><h3 style="margin-top:8px">Encode the query</h3><p>same model, same space</p></div>
+    <div class="arrow">→</div>
+    <div class="card dark" style="flex:1"><div class="kicker" style="color:#8fb8ee">RANK</div><h3 style="margin-top:8px">Cosine similarity</h3><p>IN4 filters applied to the vectors too</p></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>Hypothesis</h3><p>Matches meaning: <i>peaceful</i> ≈ <i>relaxing</i> without sharing words.</p></div>
+    <div class="card"><h3>Result: dense</h3><p>MAP@10 <b>{{MAP_DENSE}}</b>, below the simple baseline. One vector for a whole game blurs conditions such as “no combat”.</p></div>
+  </div>
+</section>
+
+<section class="slide">
+  <h1>Passage retrieval <span class="tag">ÁLVARO</span></h1>
+  <div class="card" style="margin-bottom:22px">
+    <p style="margin-bottom:8px"><b>Question:</b> is the relevant part of a long description lost in one vector?</p>
+    <span class="chunk">title</span><span class="chunk">passage 1 · story intro…</span><span class="chunk best">passage 2 · online co-op with friends</span><span class="chunk">passage 3 · features…</span>
+    <p style="margin-top:10px">160-token windows, 32 overlap · 507,959 passages · game score = <b>max</b> over its passages</p>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>Helps when evidence is local</h3><p>IN2: first five all relevant (RRRRR), led by <i>Eden Crafters</i>.</p></div>
+    <div class="card"><h3>Hurts when the need is global</h3><p>IN1: <i>Pillow Fight</i> first; one calm passage hides the fighting. MAP@10 <b>{{MAP_PASS}}</b>.</p></div>
+  </div>
+</section>
+
+<section class="slide">
+  <h1>Hybrid fusion <span class="tag">MIGUEL</span></h1>
+  <div class="grid2" style="margin-bottom:22px">
+    <div class="card"><p style="margin-bottom:8px"><b>Question:</b> do lexical and semantic rankings make different mistakes?</p>
+      <p>Reciprocal rank fusion of the top 100 of <b>simple</b> and a semantic ranking:</p>
+      <div class="formula">score(g) = Σ 1 / (60 + rank)</div>
+      <p style="margin-top:10px">Ranks only: no calibration of BM25 vs cosine.</p></div>
+    <div class="card dark"><div class="kicker" style="color:#8fb8ee">RESULT</div>
+      <div class="big" style="color:#fff;margin-top:10px">{{P5_HYBRID}}</div><div class="small" style="color:#c9d2e3">P@5 with passages: all twenty first-five results relevant</div>
+      <div class="big" style="color:#fff;margin-top:18px;font-size:48px">{{MAP_FINAL}}</div><div class="small" style="color:#c9d2e3">MAP@10 fusing with dense instead (passages: {{MAP_HYBRID}})</div></div>
+  </div>
+  <div class="take">IN1: <i>Pillow Fight</i> is high in passages but absent from simple, so fusion pushes it down; games both agree on rise.</div>
+</section>
+
+<section class="slide">
+  <h1>Results: main runs</h1>
+  <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start">
+    <div class="card"><table class="res">
+      <thead><tr><th>Run</th><th>P@5</th><th>P@10</th><th>MAP@10</th><th>nDCG@10</th></tr></thead>
+      <tbody>{{MAIN_ROWS}}</tbody></table></div>
+    <div class="card" style="padding:14px"><img src="img/m3_pr_curve.png" style="width:100%"></div>
+  </div>
+  <p class="note">Same snapshot, same {{PAIRS}}-pair pool for every run. Differences of ~0.01–0.02 are one or two rank swaps.</p>
+</section>
+
+<section class="slide">
+  <h1 style="margin-bottom:24px">Results per need</h1>
+  <div class="card" style="padding:14px 20px"><table class="grid">{{GRID}}</table></div>
+  <p class="note" style="margin-top:12px">Each square is one rank of the top 10: <span class="sq g"></span> relevant, <span class="sq r"></span> not relevant.</p>
+</section>
+
+<section class="slide" style="padding-top:64px">
+  <h1 style="margin-bottom:22px">Top 3 results per need</h1>
+  <div class="card" style="padding:10px 20px"><table class="top">
+    <thead><tr><th></th><th>Simple</th><th>Boosted</th><th class="fin">Final (simple + dense)</th></tr></thead>
+    <tbody>{{TOP}}</tbody></table></div>
+  <p class="note" style="margin-top:12px"><span class="badge R">R</span>relevant <span class="badge N" style="margin-left:14px">N</span>not relevant · boosted errors match one query word in the title</p>
+</section>
+
+<section class="slide">
+  <h1>Ablation: one change at a time</h1>
+  <div class="card"><table class="abl">
+    <thead><tr><th>Change</th><th>Before</th><th>After</th><th>Δ MAP@10</th></tr></thead>
+    <tbody>{{ABL}}</tbody></table></div>
+  <div class="take">The title weight ×3 caused the boosted losses (“Build &amp; <u>Survive</u>”, “Potion Brew: <u>Co-op</u>”), not stemming or the phrase boost. Fusion gains come from mixing lexical and semantic, not from passages.</div>
+</section>
+
+<section class="slide" style="padding-top:60px">
+  <h1 style="margin-bottom:20px">Final system and interface</h1>
+  <div style="display:grid;grid-template-columns:2.3fr 1fr;gap:22px;align-items:start">
+    <div class="card" style="padding:8px"><img src="img/in1_final_crop.png" style="width:100%;display:block;border-radius:8px"></div>
+    <div>
+      <div class="item"><span class="n">★</span><span>Default: RRF of simple + dense — P@5 {{P5_FINAL}}, MAP@10 {{MAP_FINAL}}</span></div>
+      <div class="item"><span class="n">1</span><span>All methods selectable</span></div>
+      <div class="item"><span class="n">2</span><span>Filters: Linux, reviews, positive ratio</span></div>
+      <div class="item"><span class="n">3</span><span>Best matching passage under each result</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" style="background:var(--light)">
+  <h1>Conclusions</h1>
+  <div class="item"><span class="n">✓</span><span>Simple lexical search is a strong baseline; the boosted losses came from the ×3 title weight</span></div>
+  <div class="item"><span class="n">✓</span><span>Dense retrieval alone is weaker; passages help only when the evidence is local (IN2)</span></div>
+  <div class="item"><span class="n">✓</span><span>Fusion gives the best top 5 (P@5 {{P5_FINAL}}); Solr with name weight 1 has the best MAP@10 ({{MAP_NONAME}})</span></div>
+  <div class="item"><span class="n">!</span><span>Four needs, judgments checked on a sample (κ {{KAPPA}}): findings are descriptive</span></div>
+  <div class="kicker" style="margin:18px 0 12px">POSSIBLE IMPROVEMENTS</div>
+  <div class="item"><span class="n">→</span><span>Handle negation (“no combat”), re-rank the first results with a stronger model, evaluate on more needs</span></div>
+</section>
+
+</body>
+</html>

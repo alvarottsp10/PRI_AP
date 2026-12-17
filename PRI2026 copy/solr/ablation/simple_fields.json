@@ -1,0 +1,11 @@
+{
+  "name": "simple_fields",
+  "core": "games_simple",
+  "description": "Ablation: boosted fields and weights on the lowercase-only core, no phrase boost",
+  "params": {
+    "defType": "edismax",
+    "qf": "name^3 tags_text^2 genres_text description wiki_gameplay wiki_plot wiki_lead^0.5",
+    "fl": "id,name,score",
+    "rows": 10
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "IN1": {
+    "query": "relaxing cozy peaceful no combat",
+    "fq": [],
+    "results": [
+      {
+        "id": "3159090",
+        "name": "Cozy Night",
+        "score": 0.6349546313285828,
+        "rank": 1
+      },
+      {
+        "id": "2965380",
+        "name": "Relaxing Simulator",
+        "score": 0.6216640472412109,
+        "rank": 2
+      },
+      {
+        "id": "3460950",
+        "name": "Pillow Fight",
+        "score": 0.6048611402511597,
+        "rank": 3
+      },
+      {
+        "id": "4244170",
+        "name": "Cozy Home",
+        "score": 0.5871723294258118,
+        "rank": 4
+      },
+      {
+        "id": "3468400",
+        "name": "Log Away",
+        "score": 0.5776455402374268,
+        "rank": 5
+      },
+      {
+        "id": "1139780",
+        "name": "SereNest",
+        "score": 0.548018753528595,
+        "rank": 6
+      },
+      {
+        "id": "4538860",
+        "name": "COZY MOVING DAY",
+        "score": 0.5404984951019287,
+        "rank": 7
+      },
+      {
+        "id": "3513000",
+        "name": "Comfy Girl",
+        "score": 0.53852379322052,
+        "rank": 8
+      },
+      {
+        "id": "4083540",
+        "name": "Cozy Cat",
+        "score": 0.5373051762580872,
+        "rank": 9
+      },
+      {
+        "id": "2690090",
+        "name": "Seven Second Summer Camp",
+        "score": 0.5358536243438721,
+        "rank": 10
+      },
+      {
+        "id": "2054740",
+        "name": "Cozy Time",
+        "score": 0.5321201086044312,
+        "rank": 11
+      },
+      {
+        "id": "4312080",
+        "name": "Without Sanctuary",
+        "score": 0.5320899486541748,
+        "rank": 12
+      },
+      {
+        "id": "4134110",
+        "name": "Cozy Holiday",
+        "score": 0.5275530219078064,
+        "rank": 13
+      },
+      {
+        "id": "2529290",
+        "name": "Dampf - The Cozy Tower Defense",
+        "score": 0.5229724645614624,
+        "rank": 14
+      },
+      {
+        "id": "3988920",
+        "name": "Puzzle Cozy",
+        "score": 0.520815908908844,
+        "rank": 15
+      },
+      {
+        "id": "2615090",
+        "name": "Neighbor Serene",
+        "score": 0.5203578472137451,
+        "rank": 16
+      },
+      {
+        "id": "4324840",
+        "name": "Peace Under His Roof",
+        "score": 0.5179753303527832,
+        "rank": 17
+      },
+      {
+        "id": "3946820",
+        "name": "Idle Idle",
+        "score": 0.5165126919746399,
+        "rank": 18
+      },
+      {
+        "id": "4474150",
+        "name": "Stray Cat Doors",
+        "score": 0.5153855681419373,
+        "rank": 19
+      },
+      {
+        "id": "3157220",
+        "name": "Cozy Desktop: Relaxing Weather and Atmosphere",
+        "score": 0.5137709975242615,
+        "rank": 20
+      }
+    ]
+  },
+  "IN2": {
+    "query": "co-op survival crafting base building friends",
+    "fq": [],
+    "results": [
+      {
+        "id": "1923920",
+        "name": "Base Craft: Desolate Survival",
+        "score": 0.6022647619247437,
+        "rank": 1
+      },
+      {
+        "id": "3072500",
+        "name": "Cog Foo",
+        "score": 0.5615624785423279,
+        "rank": 2
+      },
+      {
+        "id": "659120",
+        "name": "Survive",
+        "score": 0.5599918365478516,
+        "rank": 3
+      },
+      {
+        "id": "5171770",
+        "name": "Ultimate Multiplayer Survival Engine",
+        "score": 0.5366953015327454,
+        "rank": 4
+      },
+      {
+        "id": "574180",
+        "name": "Rem Survival",
+        "score": 0.5354351997375488,
+        "rank": 5
+      },
+      {
+        "id": "1140130",
+        "name": "Survival Vacancy",
+        "score": 0.5326465964317322,
+        "rank": 6
+      },
+      {
+        "id": "3793590",
+        "name": "Build & Survive",
+        "score": 0.5308890342712402,
+        "rank": 7
+      },
+      {
+        "id": "657990",
+        "name": "Crafting Dead",
+        "score": 0.5279508233070374,
+        "rank": 8
+      },
+      {
+        "id": "2939640",
+        "name": "Broventure: The Wild Co-op",
+        "score": 0.5278067588806152,
+        "rank": 9
+      },
+      {
+        "id": "1621070",
+        "name": "DeadPoly",
+        "score": 0.5276404619216919,
+        "rank": 10
+      },
+      {
+        "id": "4980810",
+        "name": "Until We Fly",
+        "score": 0.5176515579223633,
+        "rank": 11
+      },
+      {
+        "id": "2966240",
+        "name": "Factory Survival",
+        "score": 0.5156595706939697,
+        "rank": 12
+      },
+      {
+        "id": "4623280",
+        "name": "Bonfire Buddies",
+        "score": 0.5151407718658447,
+        "rank": 13
+      },
+      {
+        "id": "668910",
+        "name": "Breeze of Death",
+        "score": 0.5147417783737183,
+        "rank": 14
+      },
+      {
+        "id": "1963370",
+        "name": "No One Survived",
+        "score": 0.5137354731559753,
+        "rank": 15
+      },
+      {
+        "id": "4694100",
+        "name": "SwarmFall",
+        "score": 0.511939287185669,
+        "rank": 16
+      },
+      {
+        "id": "4182060",
+        "name": "Pioneer",
+        "score": 0.5115694403648376,
+        "rank": 17
+      },
+      {
+        "id": "4190710",
+        "name": "Shady job",
+        "score": 0.5114345550537109,
+        "rank": 18
+      },
+      {
+        "id": "1509800",
+        "name": "MAK: Survival",
+        "score": 0.511296808719635,
+        "rank": 19
+      },
+      {
+        "id": "4573380",
+        "name": "JUMP & MOW",
+        "score": 0.5094704031944275,
+        "rank": 20
+      }
+    ]
+  },
+  "IN3": {
+    "query": "samurai feudal japan shogun ninja",
+    "fq": [],
+    "results": [
+      {
+        "id": "327950",
+        "name": "Sword of the Samurai",
+        "score": 0.7341006994247437,
+        "rank": 1
+      },
+      {
+        "id": "1918520",
+        "name": "Ninja Village",
+        "score": 0.7256580591201782,
+        "rank": 2
+      },
+      {
+        "id": "1676090",
+        "name": "Destroy The Shogun",
+        "score": 0.7063824534416199,
+        "rank": 3
+      },
+      {
+        "id": "73210",
+        "name": "Sengoku",
+        "score": 0.6785991191864014,
+        "rank": 4
+      },
+      {
+        "id": "2496720",
+        "name": "Bushido Saga: Nightmare of the Samurai",
+        "score": 0.6673456430435181,
+        "rank": 5
+      },
+      {
+        "id": "486380",
+        "name": "Shigatari",
+        "score": 0.6648491621017456,
+        "rank": 6
+      },
+      {
+        "id": "2701840",
+        "name": "Samurai Ninja Wars",
+        "score": 0.6588860750198364,
+        "rank": 7
+      },
+      {
+        "id": "1074250",
+        "name": "Kunoichi",
+        "score": 0.6533206701278687,
+        "rank": 8
+      },
+      {
+        "id": "2952310",
+        "name": "Ronin's Requiem",
+        "score": 0.6516271829605103,
+        "rank": 9
+      },
+      {
+        "id": "1417050",
+        "name": "NINJA GIRL",
+        "score": 0.6506786942481995,
+        "rank": 10
+      },
+      {
+        "id": "752850",
+        "name": "Choice of the Ninja",
+        "score": 0.6481465697288513,
+        "rank": 11
+      },
+      {
+        "id": "3906260",
+        "name": "Red Masked Ronin: Desires and Shadows",
+        "score": 0.6415339708328247,
+        "rank": 12
+      },
+      {
+        "id": "1473500",
+        "name": "Rise of the samurai in VR",
+        "score": 0.6370524764060974,
+        "rank": 13
+      },
+      {
+        "id": "372150",
+        "name": "Yasai Ninja",
+        "score": 0.6316658854484558,
+        "rank": 14
+      },
+      {
+        "id": "2586560",
+        "name": "NINJA KAMUI: SHINOBI ORIGINS",
+        "score": 0.6313610672950745,
+        "rank": 15
+      },
+      {
+        "id": "1062340",
+        "name": "KATANA KAMI: A Way of the Samurai Story",
+        "score": 0.6298911571502686,
+        "rank": 16
+      },
+      {
+        "id": "5495060",
+        "name": "Sengoku Fields of Empire",
+        "score": 0.6279202699661255,
+        "rank": 17
+      },
+      {
+        "id": "201271",
+        "name": "A Total War Saga: FALL OF THE SAMURAI",
+        "score": 0.6268355846405029,
+        "rank": 18
+      },
+      {
+        "id": "574150",
+        "name": "Samurai Sword VR",
+        "score": 0.624742865562439,
+        "rank": 19
+      },
+      {
+        "id": "1933090",
+        "name": "Samurai(The Rise Of Warrior)- 武士の台頭",
+        "score": 0.6191215515136719,
+        "rank": 20
+      }
+    ]
+  },
+  "IN4": {
+    "query": "psychological horror atmosphere fear",
+    "fq": [
+      "linux:true",
+      "positive_ratio:[0.85 TO *]",
+      "total_reviews:[100 TO *]"
+    ],
+    "results": [
+      {
+        "id": "1959390",
+        "name": "Fear the Spotlight",
+        "score": 0.5807318687438965,
+        "rank": 1
+      },
+      {
+        "id": "391720",
+        "name": "Layers of Fear (2016)",
+        "score": 0.5670405030250549,
+        "rank": 2
+      },
+      {
+        "id": "420530",
+        "name": "OneShot",
+        "score": 0.47687801718711853,
+        "rank": 3
+      },
+      {
+        "id": "1604000",
+        "name": "Milk outside a bag of milk outside a bag of milk",
+        "score": 0.467859148979187,
+        "rank": 4
+      },
+      {
+        "id": "250620",
+        "name": "Among the Sleep - Enhanced Edition",
+        "score": 0.4653736650943756,
+        "rank": 5
+      },
+      {
+        "id": "1395230",
+        "name": "Almost My Floor: Prologue",
+        "score": 0.46491771936416626,
+        "rank": 6
+      },
+      {
+        "id": "2137700",
+        "name": "I'm on Observation Duty 6",
+        "score": 0.45152366161346436,
+        "rank": 7
+      },
+      {
+        "id": "214490",
+        "name": "Alien: Isolation",
+        "score": 0.4369094967842102,
+        "rank": 8
+      },
+      {
+        "id": "932220",
+        "name": "IMMURE",
+        "score": 0.4293873906135559,
+        "rank": 9
+      },
+      {
+        "id": "2356460",
+        "name": "Untitled Ghost Game",
+        "score": 0.4291493594646454,
+        "rank": 10
+      },
+      {
+        "id": "1879950",
+        "name": "Psychroma",
+        "score": 0.4223010540008545,
+        "rank": 11
+      },
+      {
+        "id": "238320",
+        "name": "Outlast",
+        "score": 0.4194614291191101,
+        "rank": 12
+      },
+      {
+        "id": "2621420",
+        "name": "The Elision Effect",
+        "score": 0.4182800054550171,
+        "rank": 13
+      },
+      {
+        "id": "2476100",
+        "name": "Creepy Tale: Some Other Place",
+        "score": 0.41618311405181885,
+        "rank": 14
+      },
+      {
+        "id": "745760",
+        "name": "Perceptions of the Dead",
+        "score": 0.4123535454273224,
+        "rank": 15
+      },
+      {
+        "id": "224260",
+        "name": "No More Room in Hell",
+        "score": 0.41145896911621094,
+        "rank": 16
+      },
+      {
+        "id": "2380340",
+        "name": "Hazy Mind",
+        "score": 0.40692761540412903,
+        "rank": 17
+      },
+      {
+        "id": "57300",
+        "name": "Amnesia: The Dark Descent",
+        "score": 0.4034782946109772,
+        "rank": 18
+      },
+      {
+        "id": "812810",
+        "name": "missed messages.",
+        "score": 0.4027460813522339,
+        "rank": 19
+      },
+      {
+        "id": "460430",
+        "name": "The Letter - Horror Visual Novel",
+        "score": 0.3992816209793091,
+        "rank": 20
+      }
+    ]
+  }
+}

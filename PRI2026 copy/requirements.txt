@@ -1,0 +1,19 @@
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.66.1
+ijson==3.5.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.5.4
+packaging==26.3
+pillow==12.3.0
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+six==1.17.0
+requests==2.34.2
+mwparserfromhell==0.7.2
+py3langid==0.4.0
+scikit-learn==1.9.1
+spacy==3.8.16
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+sentence-transformers==6.3.0

@@ -1,0 +1,12 @@
+{
+  "name": "boosted",
+  "core": "games_english",
+  "description": "English analysis (stop words, stemming), more fields with boosts, phrase boost",
+  "params": {
+    "defType": "edismax",
+    "qf": "name^3 tags_text^2 genres_text description wiki_gameplay wiki_plot wiki_lead^0.5",
+    "pf": "description^2 tags_text^2",
+    "fl": "id,name,score",
+    "rows": 10
+  }
+}

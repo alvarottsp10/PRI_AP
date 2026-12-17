@@ -1,0 +1,510 @@
+{
+  "IN1": {
+    "query": "relaxing cozy peaceful no combat",
+    "fq": [],
+    "results": [
+      {
+        "id": "2965380",
+        "name": "Relaxing Simulator",
+        "score": 11.194903,
+        "rank": 1
+      },
+      {
+        "id": "4538860",
+        "name": "COZY MOVING DAY",
+        "score": 9.515668,
+        "rank": 2
+      },
+      {
+        "id": "2991110",
+        "name": "Wilderless: Meadowfell",
+        "score": 8.677911,
+        "rank": 3
+      },
+      {
+        "id": "4774600",
+        "name": "Farming Chillhood",
+        "score": 8.556971,
+        "rank": 4
+      },
+      {
+        "id": "4923700",
+        "name": "Tiny Desktop Birds",
+        "score": 8.458753,
+        "rank": 5
+      },
+      {
+        "id": "3881680",
+        "name": "Firefly Haven",
+        "score": 8.437744,
+        "rank": 6
+      },
+      {
+        "id": "4244170",
+        "name": "Cozy Home",
+        "score": 8.430039,
+        "rank": 7
+      },
+      {
+        "id": "4492650",
+        "name": "Cozy Petchi Cats",
+        "score": 8.41749,
+        "rank": 8
+      },
+      {
+        "id": "5030570",
+        "name": "Supermarket Organizer",
+        "score": 8.391895,
+        "rank": 9
+      },
+      {
+        "id": "3925980",
+        "name": "Peaceful Gardens 2: Cute Cats - Hidden Objects Collector's Edition",
+        "score": 8.308207,
+        "rank": 10
+      },
+      {
+        "id": "3943900",
+        "name": "Hidden Pairs 3: Lovely Birds - Hidden Objects",
+        "score": 8.287387,
+        "rank": 11
+      },
+      {
+        "id": "4396660",
+        "name": "Cat Mirror",
+        "score": 8.224196,
+        "rank": 12
+      },
+      {
+        "id": "4134110",
+        "name": "Cozy Holiday",
+        "score": 8.205544,
+        "rank": 13
+      },
+      {
+        "id": "3666490",
+        "name": "Raccoon Cocoon: A Cozy Puzzle Game",
+        "score": 8.177504,
+        "rank": 14
+      },
+      {
+        "id": "4776790",
+        "name": "Puzzle O´Matic",
+        "score": 8.153374,
+        "rank": 15
+      },
+      {
+        "id": "4851420",
+        "name": "Cozy Cleanup",
+        "score": 8.106433,
+        "rank": 16
+      },
+      {
+        "id": "3508220",
+        "name": "Art-Therapy: Jigsaw",
+        "score": 8.058674,
+        "rank": 17
+      },
+      {
+        "id": "4443740",
+        "name": "Pure Sawt",
+        "score": 7.9925,
+        "rank": 18
+      },
+      {
+        "id": "4207100",
+        "name": "I Know a Spot",
+        "score": 7.9827504,
+        "rank": 19
+      },
+      {
+        "id": "4301570",
+        "name": "Sokocat: Castaway",
+        "score": 7.963111,
+        "rank": 20
+      }
+    ]
+  },
+  "IN2": {
+    "query": "co-op survival crafting base building friends",
+    "fq": [],
+    "results": [
+      {
+        "id": "1509800",
+        "name": "MAK: Survival",
+        "score": 13.938616,
+        "rank": 1
+      },
+      {
+        "id": "3727820",
+        "name": "Dustward",
+        "score": 13.751642,
+        "rank": 2
+      },
+      {
+        "id": "1923920",
+        "name": "Base Craft: Desolate Survival",
+        "score": 12.671593,
+        "rank": 3
+      },
+      {
+        "id": "1048280",
+        "name": "UNKNOWN REGION",
+        "score": 12.522853,
+        "rank": 4
+      },
+      {
+        "id": "1621070",
+        "name": "DeadPoly",
+        "score": 12.426169,
+        "rank": 5
+      },
+      {
+        "id": "671640",
+        "name": "Deadburg",
+        "score": 12.003034,
+        "rank": 6
+      },
+      {
+        "id": "574180",
+        "name": "Rem Survival",
+        "score": 11.770367,
+        "rank": 7
+      },
+      {
+        "id": "3236110",
+        "name": "Highrisers Couch Co-Op",
+        "score": 11.591388,
+        "rank": 8
+      },
+      {
+        "id": "4609770",
+        "name": "Not Quite Dead: Open World Survival",
+        "score": 11.56107,
+        "rank": 9
+      },
+      {
+        "id": "4743950",
+        "name": "Titanhelm",
+        "score": 11.543349,
+        "rank": 10
+      },
+      {
+        "id": "2097900",
+        "name": "Hold or Die",
+        "score": 11.503076,
+        "rank": 11
+      },
+      {
+        "id": "3384840",
+        "name": "Blacksmith Simulator",
+        "score": 11.351072,
+        "rank": 12
+      },
+      {
+        "id": "418030",
+        "name": "Subsistence",
+        "score": 11.156073,
+        "rank": 13
+      },
+      {
+        "id": "1284190",
+        "name": "The Planet Crafter",
+        "score": 11.151951,
+        "rank": 14
+      },
+      {
+        "id": "4343600",
+        "name": "Mo Wu Tian Gong",
+        "score": 11.089832,
+        "rank": 15
+      },
+      {
+        "id": "1625450",
+        "name": "Muck",
+        "score": 10.899695,
+        "rank": 16
+      },
+      {
+        "id": "2080690",
+        "name": "Sunkenland",
+        "score": 10.869328,
+        "rank": 17
+      },
+      {
+        "id": "2363260",
+        "name": "Mizz Survival",
+        "score": 10.8296585,
+        "rank": 18
+      },
+      {
+        "id": "4346450",
+        "name": "Stoned to Death",
+        "score": 10.762962,
+        "rank": 19
+      },
+      {
+        "id": "325210",
+        "name": "Arctico",
+        "score": 10.7443695,
+        "rank": 20
+      }
+    ]
+  },
+  "IN3": {
+    "query": "samurai feudal japan shogun ninja",
+    "fq": [],
+    "results": [
+      {
+        "id": "3846830",
+        "name": "Total War: SHOGUN 2 - Complete Edition",
+        "score": 17.166836,
+        "rank": 1
+      },
+      {
+        "id": "73210",
+        "name": "Sengoku",
+        "score": 15.901869,
+        "rank": 2
+      },
+      {
+        "id": "946500",
+        "name": "Waifu Hunter - Episode 1 : The Runaway Samurai",
+        "score": 15.778751,
+        "rank": 3
+      },
+      {
+        "id": "1918520",
+        "name": "Ninja Village",
+        "score": 15.171293,
+        "rank": 4
+      },
+      {
+        "id": "372150",
+        "name": "Yasai Ninja",
+        "score": 15.131462,
+        "rank": 5
+      },
+      {
+        "id": "485360",
+        "name": "Disgraced",
+        "score": 14.265198,
+        "rank": 6
+      },
+      {
+        "id": "1074250",
+        "name": "Kunoichi",
+        "score": 14.095743,
+        "rank": 7
+      },
+      {
+        "id": "868930",
+        "name": "Nobunaga's Shadow",
+        "score": 13.911004,
+        "rank": 8
+      },
+      {
+        "id": "3906260",
+        "name": "Red Masked Ronin: Desires and Shadows",
+        "score": 13.894888,
+        "rank": 9
+      },
+      {
+        "id": "34330",
+        "name": "Total War: SHOGUN 2",
+        "score": 13.68947,
+        "rank": 10
+      },
+      {
+        "id": "327950",
+        "name": "Sword of the Samurai",
+        "score": 13.602385,
+        "rank": 11
+      },
+      {
+        "id": "2399640",
+        "name": "Samurai Kento",
+        "score": 13.21483,
+        "rank": 12
+      },
+      {
+        "id": "3272300",
+        "name": "Yasuke Simulator",
+        "score": 12.864283,
+        "rank": 13
+      },
+      {
+        "id": "1676090",
+        "name": "Destroy The Shogun",
+        "score": 12.784248,
+        "rank": 14
+      },
+      {
+        "id": "5274500",
+        "name": "Eiroku: Path of the Wanderer",
+        "score": 12.6729145,
+        "rank": 15
+      },
+      {
+        "id": "1655920",
+        "name": "Shin Lotion Samurai",
+        "score": 12.528975,
+        "rank": 16
+      },
+      {
+        "id": "809870",
+        "name": "Ninjin: Clash of Carrots",
+        "score": 11.763756,
+        "rank": 17
+      },
+      {
+        "id": "752850",
+        "name": "Choice of the Ninja",
+        "score": 11.73673,
+        "rank": 18
+      },
+      {
+        "id": "345240",
+        "name": "SHOGUN: Total War™ - Collection",
+        "score": 11.671377,
+        "rank": 19
+      },
+      {
+        "id": "2733920",
+        "name": "Cat Search in Feudal Japan",
+        "score": 11.572514,
+        "rank": 20
+      }
+    ]
+  },
+  "IN4": {
+    "query": "psychological horror atmosphere fear",
+    "fq": [
+      "linux:true",
+      "positive_ratio:[0.85 TO *]",
+      "total_reviews:[100 TO *]"
+    ],
+    "results": [
+      {
+        "id": "22120",
+        "name": "Penumbra: Black Plague Gold Edition",
+        "score": 7.7409782,
+        "rank": 1
+      },
+      {
+        "id": "1959390",
+        "name": "Fear the Spotlight",
+        "score": 6.3282647,
+        "rank": 2
+      },
+      {
+        "id": "3676960",
+        "name": "THE LAST TRAIN: Baquedano",
+        "score": 5.7468977,
+        "rank": 3
+      },
+      {
+        "id": "932220",
+        "name": "IMMURE",
+        "score": 4.9654937,
+        "rank": 4
+      },
+      {
+        "id": "214490",
+        "name": "Alien: Isolation",
+        "score": 4.7160654,
+        "rank": 5
+      },
+      {
+        "id": "953490",
+        "name": "CARRION",
+        "score": 4.288324,
+        "rank": 6
+      },
+      {
+        "id": "391720",
+        "name": "Layers of Fear (2016)",
+        "score": 4.2541466,
+        "rank": 7
+      },
+      {
+        "id": "1805930",
+        "name": "Pumpkin Eater",
+        "score": 4.066766,
+        "rank": 8
+      },
+      {
+        "id": "250620",
+        "name": "Among the Sleep - Enhanced Edition",
+        "score": 4.0507536,
+        "rank": 9
+      },
+      {
+        "id": "1092790",
+        "name": "Inscryption",
+        "score": 3.9905152,
+        "rank": 10
+      },
+      {
+        "id": "1583850",
+        "name": "Asleep - Ato 1",
+        "score": 3.9301486,
+        "rank": 11
+      },
+      {
+        "id": "2137700",
+        "name": "I'm on Observation Duty 6",
+        "score": 3.9065251,
+        "rank": 12
+      },
+      {
+        "id": "1263230",
+        "name": "Cooking Companions",
+        "score": 3.7121124,
+        "rank": 13
+      },
+      {
+        "id": "589780",
+        "name": "The Red Strings Club",
+        "score": 3.691393,
+        "rank": 14
+      },
+      {
+        "id": "2846290",
+        "name": "Unspoken",
+        "score": 3.6549208,
+        "rank": 15
+      },
+      {
+        "id": "585890",
+        "name": "Sweetest Monster",
+        "score": 3.648478,
+        "rank": 16
+      },
+      {
+        "id": "364230",
+        "name": "Lucius Demake",
+        "score": 3.6416254,
+        "rank": 17
+      },
+      {
+        "id": "1850550",
+        "name": "I'm on Observation Duty 5",
+        "score": 3.6124864,
+        "rank": 18
+      },
+      {
+        "id": "2657900",
+        "name": "For Sale",
+        "score": 3.6007266,
+        "rank": 19
+      },
+      {
+        "id": "1730360",
+        "name": "I'm on Observation Duty 4",
+        "score": 3.5244086,
+        "rank": 20
+      }
+    ]
+  }
+}

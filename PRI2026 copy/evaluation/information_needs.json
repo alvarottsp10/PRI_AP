@@ -1,0 +1,35 @@
+[
+  {
+    "id": "IN1",
+    "title": "Relaxing games without combat",
+    "description": "Calm games to play when tired, where the player is never asked to fight.",
+    "relevant": "Cozy, creative, farming, puzzle or building games with no fighting.",
+    "not_relevant": "Games that look casual or cute but are based on combat or shooting.",
+    "query": "relaxing cozy peaceful no combat"
+  },
+  {
+    "id": "IN2",
+    "title": "Cooperative survival games",
+    "description": "Survival games that a group of friends can play together online.",
+    "relevant": "Survival or crafting games with a cooperative mode where players build and survive together.",
+    "not_relevant": "Single-player survival games, or competitive games (battle royale, PvP only).",
+    "query": "co-op survival crafting base building friends"
+  },
+  {
+    "id": "IN3",
+    "title": "Games set in feudal Japan",
+    "description": "Games whose story or world takes place in feudal Japan or in Japanese folklore.",
+    "relevant": "The setting is historical or mythological Japan (samurai, shoguns, ninjas, yokai).",
+    "not_relevant": "Games developed in Japan but set elsewhere, or with only a samurai character in another setting.",
+    "query": "samurai feudal japan shogun ninja"
+  },
+  {
+    "id": "IN4",
+    "title": "Well-reviewed horror games for Linux",
+    "description": "A Linux user looks for horror games that other players liked.",
+    "relevant": "Horror games (psychological or survival horror) that run on Linux and have mostly positive reviews.",
+    "not_relevant": "Games that only have dark visuals or a horror tag but are another genre, such as action or puzzle.",
+    "query": "psychological horror atmosphere fear",
+    "fq": ["linux:true", "positive_ratio:[0.85 TO *]", "total_reviews:[100 TO *]"]
+  }
+]

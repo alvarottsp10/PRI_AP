@@ -1,0 +1,103 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "source_sha256": "9f47edfc81dab6ac4b3bbd9cc28beddc6346a89ec29d1c3249f278b41c2589cc",
+  "sample": false,
+  "chunk_tokens": 160,
+  "chunk_overlap": 32,
+  "chunk_scoring": "max",
+  "passage_count": 507959,
+  "count": 142127,
+  "depth": 10,
+  "pool_depth": 20,
+  "ablation_depth": 10,
+  "fusion_depth": 100,
+  "rrf_k": 60,
+  "main_runs": [
+    "simple",
+    "boosted",
+    "dense",
+    "passages",
+    "hybrid",
+    "tuned"
+  ],
+  "ablation_runs": [
+    "english_basic",
+    "simple_fields",
+    "boosted_nopf",
+    "boosted_noname",
+    "hybrid_dense",
+    "hybrid_boosted"
+  ],
+  "lexical_setups": {
+    "simple": {
+      "name": "simple",
+      "core": "games_simple",
+      "description": "Baseline: lowercase-only analysis, search in name and Steam description, no boosts",
+      "params": {
+        "defType": "edismax",
+        "qf": "name description",
+        "fl": "id,name,score",
+        "rows": 10
+      }
+    },
+    "boosted": {
+      "name": "boosted",
+      "core": "games_english",
+      "description": "English analysis (stop words, stemming), more fields with boosts, phrase boost",
+      "params": {
+        "defType": "edismax",
+        "qf": "name^3 tags_text^2 genres_text description wiki_gameplay wiki_plot wiki_lead^0.5",
+        "pf": "description^2 tags_text^2",
+        "fl": "id,name,score",
+        "rows": 10
+      }
+    },
+    "english_basic": {
+      "name": "english_basic",
+      "core": "games_english",
+      "description": "Ablation: English analysis only, same fields as simple (name description), no boosts",
+      "params": {
+        "defType": "edismax",
+        "qf": "name description",
+        "fl": "id,name,score",
+        "rows": 10
+      }
+    },
+    "simple_fields": {
+      "name": "simple_fields",
+      "core": "games_simple",
+      "description": "Ablation: boosted fields and weights on the lowercase-only core, no phrase boost",
+      "params": {
+        "defType": "edismax",
+        "qf": "name^3 tags_text^2 genres_text description wiki_gameplay wiki_plot wiki_lead^0.5",
+        "fl": "id,name,score",
+        "rows": 10
+      }
+    },
+    "boosted_nopf": {
+      "name": "boosted_nopf",
+      "core": "games_english",
+      "description": "Ablation: boosted without the phrase boost (pf)",
+      "params": {
+        "defType": "edismax",
+        "qf": "name^3 tags_text^2 genres_text description wiki_gameplay wiki_plot wiki_lead^0.5",
+        "fl": "id,name,score",
+        "rows": 10
+      }
+    },
+    "boosted_noname": {
+      "name": "boosted_noname",
+      "core": "games_english",
+      "description": "Ablation: boosted with the name weight lowered from 3 to 1",
+      "params": {
+        "defType": "edismax",
+        "qf": "name tags_text^2 genres_text description wiki_gameplay wiki_plot wiki_lead^0.5",
+        "pf": "description^2 tags_text^2",
+        "fl": "id,name,score",
+        "rows": 10
+      }
+    }
+  },
+  "needs_sha256": "ccd45b64da2c35e451348ac1aec78b50e814af45dd4e6110242c4b7fe6df9fd0"
+}

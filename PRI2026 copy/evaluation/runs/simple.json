@@ -1,0 +1,274 @@
+{
+  "IN1": {
+    "query": "relaxing cozy peaceful no combat",
+    "fq": [],
+    "matches": 55001,
+    "results": [
+      {
+        "rank": 1,
+        "id": "2965380",
+        "name": "Relaxing Simulator",
+        "score": 11.194903
+      },
+      {
+        "rank": 2,
+        "id": "4538860",
+        "name": "COZY MOVING DAY",
+        "score": 9.515668
+      },
+      {
+        "rank": 3,
+        "id": "2991110",
+        "name": "Wilderless: Meadowfell",
+        "score": 8.677911
+      },
+      {
+        "rank": 4,
+        "id": "4774600",
+        "name": "Farming Chillhood",
+        "score": 8.556971
+      },
+      {
+        "rank": 5,
+        "id": "4923700",
+        "name": "Tiny Desktop Birds",
+        "score": 8.458753
+      },
+      {
+        "rank": 6,
+        "id": "3881680",
+        "name": "Firefly Haven",
+        "score": 8.437744
+      },
+      {
+        "rank": 7,
+        "id": "4244170",
+        "name": "Cozy Home",
+        "score": 8.430039
+      },
+      {
+        "rank": 8,
+        "id": "4492650",
+        "name": "Cozy Petchi Cats",
+        "score": 8.41749
+      },
+      {
+        "rank": 9,
+        "id": "5030570",
+        "name": "Supermarket Organizer",
+        "score": 8.391895
+      },
+      {
+        "rank": 10,
+        "id": "3925980",
+        "name": "Peaceful Gardens 2: Cute Cats - Hidden Objects Collector's Edition",
+        "score": 8.308207
+      }
+    ]
+  },
+  "IN2": {
+    "query": "co-op survival crafting base building friends",
+    "fq": [],
+    "matches": 43502,
+    "results": [
+      {
+        "rank": 1,
+        "id": "1509800",
+        "name": "MAK: Survival",
+        "score": 13.938616
+      },
+      {
+        "rank": 2,
+        "id": "3727820",
+        "name": "Dustward",
+        "score": 13.751642
+      },
+      {
+        "rank": 3,
+        "id": "1923920",
+        "name": "Base Craft: Desolate Survival",
+        "score": 12.671593
+      },
+      {
+        "rank": 4,
+        "id": "1048280",
+        "name": "UNKNOWN REGION",
+        "score": 12.522853
+      },
+      {
+        "rank": 5,
+        "id": "1621070",
+        "name": "DeadPoly",
+        "score": 12.426169
+      },
+      {
+        "rank": 6,
+        "id": "671640",
+        "name": "Deadburg",
+        "score": 12.003034
+      },
+      {
+        "rank": 7,
+        "id": "574180",
+        "name": "Rem Survival",
+        "score": 11.770367
+      },
+      {
+        "rank": 8,
+        "id": "3236110",
+        "name": "Highrisers Couch Co-Op",
+        "score": 11.591388
+      },
+      {
+        "rank": 9,
+        "id": "4609770",
+        "name": "Not Quite Dead: Open World Survival",
+        "score": 11.56107
+      },
+      {
+        "rank": 10,
+        "id": "4743950",
+        "name": "Titanhelm",
+        "score": 11.543349
+      }
+    ]
+  },
+  "IN3": {
+    "query": "samurai feudal japan shogun ninja",
+    "fq": [],
+    "matches": 2648,
+    "results": [
+      {
+        "rank": 1,
+        "id": "3846830",
+        "name": "Total War: SHOGUN 2 - Complete Edition",
+        "score": 17.166836
+      },
+      {
+        "rank": 2,
+        "id": "73210",
+        "name": "Sengoku",
+        "score": 15.901869
+      },
+      {
+        "rank": 3,
+        "id": "946500",
+        "name": "Waifu Hunter - Episode 1 : The Runaway Samurai",
+        "score": 15.778751
+      },
+      {
+        "rank": 4,
+        "id": "1918520",
+        "name": "Ninja Village",
+        "score": 15.171293
+      },
+      {
+        "rank": 5,
+        "id": "372150",
+        "name": "Yasai Ninja",
+        "score": 15.131462
+      },
+      {
+        "rank": 6,
+        "id": "485360",
+        "name": "Disgraced",
+        "score": 14.265198
+      },
+      {
+        "rank": 7,
+        "id": "1074250",
+        "name": "Kunoichi",
+        "score": 14.095743
+      },
+      {
+        "rank": 8,
+        "id": "868930",
+        "name": "Nobunaga's Shadow",
+        "score": 13.911004
+      },
+      {
+        "rank": 9,
+        "id": "3906260",
+        "name": "Red Masked Ronin: Desires and Shadows",
+        "score": 13.894888
+      },
+      {
+        "rank": 10,
+        "id": "34330",
+        "name": "Total War: SHOGUN 2",
+        "score": 13.68947
+      }
+    ]
+  },
+  "IN4": {
+    "query": "psychological horror atmosphere fear",
+    "fq": [
+      "linux:true",
+      "positive_ratio:[0.85 TO *]",
+      "total_reviews:[100 TO *]"
+    ],
+    "matches": 266,
+    "results": [
+      {
+        "rank": 1,
+        "id": "22120",
+        "name": "Penumbra: Black Plague Gold Edition",
+        "score": 7.7409782
+      },
+      {
+        "rank": 2,
+        "id": "1959390",
+        "name": "Fear the Spotlight",
+        "score": 6.3282647
+      },
+      {
+        "rank": 3,
+        "id": "3676960",
+        "name": "THE LAST TRAIN: Baquedano",
+        "score": 5.7468977
+      },
+      {
+        "rank": 4,
+        "id": "932220",
+        "name": "IMMURE",
+        "score": 4.9654937
+      },
+      {
+        "rank": 5,
+        "id": "214490",
+        "name": "Alien: Isolation",
+        "score": 4.7160654
+      },
+      {
+        "rank": 6,
+        "id": "953490",
+        "name": "CARRION",
+        "score": 4.288324
+      },
+      {
+        "rank": 7,
+        "id": "391720",
+        "name": "Layers of Fear (2016)",
+        "score": 4.2541466
+      },
+      {
+        "rank": 8,
+        "id": "1805930",
+        "name": "Pumpkin Eater",
+        "score": 4.066766
+      },
+      {
+        "rank": 9,
+        "id": "250620",
+        "name": "Among the Sleep - Enhanced Edition",
+        "score": 4.0507536
+      },
+      {
+        "rank": 10,
+        "id": "1092790",
+        "name": "Inscryption",
+        "score": 3.9905152
+      }
+    ]
+  }
+}

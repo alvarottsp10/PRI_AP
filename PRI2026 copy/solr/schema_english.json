@@ -1,0 +1,221 @@
+{
+  "add-field-type": [
+    {
+      "name": "game_text",
+      "class": "solr.TextField",
+      "positionIncrementGap": "100",
+      "analyzer": {
+        "tokenizer": {
+          "class": "solr.StandardTokenizerFactory"
+        },
+        "filters": [
+          {
+            "class": "solr.LowerCaseFilterFactory"
+          },
+          {
+            "class": "solr.ASCIIFoldingFilterFactory"
+          },
+          {
+            "class": "solr.EnglishPossessiveFilterFactory"
+          },
+          {
+            "class": "solr.StopFilterFactory",
+            "words": "lang/stopwords_en.txt",
+            "ignoreCase": "true"
+          },
+          {
+            "class": "solr.PorterStemFilterFactory"
+          }
+        ]
+      }
+    }
+  ],
+  "add-field": [
+    {
+      "name": "name",
+      "type": "game_text",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "description",
+      "type": "game_text",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "short_description",
+      "type": "game_text",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "developers",
+      "type": "string",
+      "indexed": true,
+      "stored": true,
+      "multiValued": true
+    },
+    {
+      "name": "publishers",
+      "type": "string",
+      "indexed": true,
+      "stored": true,
+      "multiValued": true
+    },
+    {
+      "name": "genres",
+      "type": "string",
+      "indexed": true,
+      "stored": true,
+      "multiValued": true
+    },
+    {
+      "name": "tags",
+      "type": "string",
+      "indexed": true,
+      "stored": true,
+      "multiValued": true
+    },
+    {
+      "name": "genres_text",
+      "type": "game_text",
+      "indexed": true,
+      "stored": false,
+      "multiValued": true
+    },
+    {
+      "name": "tags_text",
+      "type": "game_text",
+      "indexed": true,
+      "stored": false,
+      "multiValued": true
+    },
+    {
+      "name": "release_date",
+      "type": "pdate",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "release_year",
+      "type": "pint",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "price",
+      "type": "pfloat",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "windows",
+      "type": "boolean",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "mac",
+      "type": "boolean",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "linux",
+      "type": "boolean",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "positive",
+      "type": "pint",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "negative",
+      "type": "pint",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "total_reviews",
+      "type": "pint",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "positive_ratio",
+      "type": "pfloat",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "metacritic_score",
+      "type": "pint",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "game_modes",
+      "type": "string",
+      "indexed": true,
+      "stored": true,
+      "multiValued": true
+    },
+    {
+      "name": "series",
+      "type": "string",
+      "indexed": true,
+      "stored": true,
+      "multiValued": true
+    },
+    {
+      "name": "has_wikipedia",
+      "type": "boolean",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "wiki_title",
+      "type": "string",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "wiki_lead",
+      "type": "game_text",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "wiki_gameplay",
+      "type": "game_text",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "wiki_plot",
+      "type": "game_text",
+      "indexed": true,
+      "stored": true
+    },
+    {
+      "name": "wiki_reception",
+      "type": "game_text",
+      "indexed": true,
+      "stored": true
+    }
+  ],
+  "add-copy-field": [
+    {
+      "source": "genres",
+      "dest": "genres_text"
+    },
+    {
+      "source": "tags",
+      "dest": "tags_text"
+    }
+  ]
+}

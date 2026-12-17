@@ -1,0 +1,9 @@
+setup,need,relevant_in_pool,P@5,P@10,AP
+simple,IN1,13,0.80,0.90,0.835
+simple,IN2,13,1.00,1.00,1.000
+simple,IN3,16,1.00,1.00,1.000
+simple,IN4,14,1.00,0.80,0.762
+boosted,IN1,13,0.40,0.60,0.403
+boosted,IN2,13,0.40,0.50,0.320
+boosted,IN3,16,1.00,0.90,0.890
+boosted,IN4,14,1.00,1.00,1.000

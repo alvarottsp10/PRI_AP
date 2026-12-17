@@ -1,0 +1,34 @@
+digraph UML {
+  rankdir=LR; nodesep=0.12; ranksep=0.5; pad=0.02;
+  node [shape=plain, fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=10, arrowhead=none, penwidth=0.8];
+
+  Company [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3">
+    <tr><td><b>Company</b></td></tr><hr/><tr><td align="left">name</td></tr></table>>];
+  Genre [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3">
+    <tr><td><b>Genre</b></td></tr><hr/><tr><td align="left">name</td></tr></table>>];
+  Tag [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3">
+    <tr><td><b>Tag</b></td></tr><hr/><tr><td align="left">name</td></tr></table>>];
+
+  Game [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3">
+    <tr><td><b>Game</b></td></tr><hr/>
+    <tr><td align="left">appid<br align="left"/>name<br align="left"/>release_date<br align="left"/>price<br align="left"/>positive_reviews<br align="left"/>negative_reviews<br align="left"/>store_description<br align="left"/>summary<br align="left"/>gameplay<br align="left"/>plot<br align="left"/>critical_reception<br align="left"/></td></tr></table>>];
+
+  Platform [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3">
+    <tr><td><b>Platform</b></td></tr><hr/><tr><td align="left">name</td></tr></table>>];
+  Series [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3">
+    <tr><td><b>Series</b></td></tr><hr/><tr><td align="left">name</td></tr></table>>];
+  GameMode [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3">
+    <tr><td><b>GameMode</b></td></tr><hr/><tr><td align="left">name</td></tr></table>>];
+
+  Company -> Game [taillabel="1..*", headlabel="*", label="develops"];
+  Company -> Game [taillabel="1..*", headlabel="*", label="publishes"];
+  Genre -> Game [taillabel="1..*", headlabel="*"];
+  Tag -> Game [taillabel="*", headlabel="*", label="tagged (votes)"];
+  Game -> Platform [taillabel="*", headlabel="1..*", label="runs on"];
+  Game -> Series [taillabel="*", headlabel="0..1", label="part of"];
+  Game -> GameMode [taillabel="*", headlabel="*", label="supports"];
+
+  {rank=same; Company; Genre; Tag;}
+  {rank=same; Platform; Series; GameMode;}
+}

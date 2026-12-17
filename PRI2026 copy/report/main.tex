@@ -1,0 +1,571 @@
+\documentclass[sigconf,nonacm,balance=false]{acmart}
+
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{amsmath}
+
+% Let floats share pages with text (many small figures and tables).
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}
+\renewcommand{\dblfloatpagefraction}{0.8}
+\setcounter{topnumber}{4}
+\setcounter{dbltopnumber}{3}
+\setcounter{totalnumber}{6}
+\setlength{\emergencystretch}{1.5em}
+
+% Collection numbers: report/stats.tex (src/characterize.py).
+% Solr evaluation numbers: report/eval_stats.tex and tables/evaluation.tex (src/evaluate.py).
+% Final evaluation numbers: report/m3_stats.tex, m3_agreement.tex and tables/m3_*.tex
+% (src/evaluate_m3.py).
+\input{stats.tex}
+\input{eval_stats.tex}
+\input{m3_stats.tex}
+\input{m3_agreement.tex}
+
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+
+\begin{document}
+
+\title{GameFinder: Lexical, Semantic and Hybrid Retrieval of Steam Games}
+
+\author{Miguel Oliveira}
+\affiliation{\institution{FEUP, University of Porto}\city{Porto}\country{Portugal}}
+\email{up202208340@up.pt}
+
+\author{Álvaro Pacheco}
+\affiliation{\institution{FEUP, University of Porto}\city{Porto}\country{Portugal}}
+\email{up202207733@up.pt}
+
+\begin{abstract}
+Game stores such as Steam list tens of thousands of games, but they can only be filtered by
+genre, tag or price. This makes it hard to find a game by the experience it offers, such as a
+relaxing game without combat. GameFinder is a search system for this kind of query. We start
+from the Steam Games Dataset, clean the store descriptions and link each game to Wikidata and
+to its English Wikipedia article using the Steam ID, which gives a collection of
+\numDocuments{} games. Most games are recent Indie games, and only \pctWikipedia\% of them,
+mostly popular ones, have a Wikipedia article. We index the collection in Apache Solr and
+compare two search setups on four information needs. The simple setup is better (MAP@10
+\mtMapSimple{} against \mtMapBoosted{}). Lowering the title weight gave the largest
+improvement we observed in the ablation study. We then add semantic search with MiniLM
+embeddings, passage retrieval and rank fusion. Fusing simple and dense achieved P@5 of
+\mtPfiveHybridDense{}. We chose it for the first five results, while the lexical variant with
+a lower title weight achieved higher MAP@10 (\mtMapBoostedNoname{} versus \mtMapHybridDense{}).
+\end{abstract}
+
+\keywords{information retrieval, video games, Steam, Wikipedia, Solr, semantic search, evaluation}
+
+\maketitle
+
+\section{Introduction}
+
+Steam is the largest store for PC games. Before 2014, fewer than 500 games were released on
+it each year; in 2025 there were more than 20{,}000 (Figure~\ref{fig:years}). Players often do
+not look for a specific title, but for a type of experience. However, store filters only cover
+fields such as genre, price or platform. The experience itself is described in text: in the
+store page and, for well-known games, in encyclopedia articles.
+
+GameFinder finds games from free-text queries of this kind. Sections~\ref{sec:sources}
+to~\ref{sec:characterization} describe the data, Sections~\ref{sec:needs}
+to~\ref{sec:evaluation} the search with Solr and its evaluation, and
+Sections~\ref{sec:semantic} to~\ref{sec:results} the semantic search, the individual
+explorations and the final comparison of all the setups.
+
+\section{Data Sources}
+\label{sec:sources}
+
+We use the three sources in Table~\ref{tab:sources}. The Steam dataset provides the games and
+their store text, Wikipedia adds descriptive text, and Wikidata connects the two.
+
+\begin{table}[tb]
+\caption{Data sources.}
+\label{tab:sources}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Source & Access & Format, license \\
+\midrule
+Steam Games~\cite{fronkongames2024steam} & Kaggle, version 64 & JSON, 1.07\,GB; MIT \\
+Wikidata~\cite{vrandecic2014wikidata} & SPARQL queries & JSON; CC0 \\
+Wikipedia~\cite{wikipedia} & MediaWiki API & Wikitext; CC BY-SA 4.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Steam Games Dataset}
+This dataset is published on Kaggle by Fronkon Games under the MIT license. It is made with a
+scraper that uses the Steam API~\cite{fronkongames2023scraper}. It is updated every week and
+Kaggle only serves the latest version, so our script records the version and a checksum of the
+file. Our copy is version 64, downloaded on 10 December 2026, and has \numRawGames{}
+games. Each game has an ID (\texttt{appid}), a name, a store description, a release date,
+developers, publishers, genres, user tags, platforms, price and review counts. The data comes
+from Steam itself and can be trusted, but the descriptions are written to sell the game, and
+some are empty, very short, in another language or repeated across games.
+
+\subsection{Wikidata and Wikipedia}
+Wikidata is an open knowledge base edited by volunteers~\cite{vrandecic2014wikidata}. For each
+game it can store the Steam ID (property P1733) and a link to its Wikipedia article, which is
+exactly what we need to connect the two other sources. The English Wikipedia has long articles
+about well-known games, which usually have the same sections (introduction, gameplay, plot,
+development and reception), so each section can be stored as a separate field.
+
+\section{Data Preparation}
+\label{sec:pipeline}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.84\textwidth]{figures/pipeline_dfd.pdf}
+  \caption{Pipeline: data sources (blue), processing steps (orange) and files (gray). Steps 1--7
+  build the collection, 8--9 the Solr search and 10--13 the semantic search.}
+  \label{fig:dfd}
+\end{figure*}
+
+Figure~\ref{fig:dfd} shows the pipeline, now with the Solr and semantic search steps. It is
+written in Python, with one script per step, and a Makefile runs all the steps in order.
+
+\subsection{Cleaning the Steam data}
+For each game we take the store description and remove HTML tags and extra spaces. A game is
+removed if its description is empty, has fewer than \numMinWords{} words, is not in English
+(detected with \texttt{langid.py}~\cite{lui2012langid}) or is the same as another game's.
+We keep only English because Wikipedia and the queries are in English. Dates are converted to
+a single format. Table~\ref{tab:pipeline} shows how many games each step removes.
+
+\begin{table}[tb]
+\caption{Number of games after each step.}
+\label{tab:pipeline}
+\small
+\input{tables/pipeline_counts.tex}
+\end{table}
+
+\subsection{Collecting and linking Wikidata and Wikipedia}
+Wikidata is queried with SPARQL to get every game with a Steam ID and the title of its English
+Wikipedia article, plus its game modes and series. The Wikipedia articles are then downloaded
+through the MediaWiki API and cleaned with \texttt{mwparserfromhell}~\cite{mwparserfromhell}.
+Each article is split into sections based on their titles. The three sources are joined by
+the Steam ID. Games with no match keep only their Steam data.
+
+\subsection{Conceptual model}
+Figure~\ref{fig:uml} shows the conceptual model of the domain. The main entity is the
+\emph{Game}, which is developed and published by companies, has genres and user tags (with
+their number of votes), runs on one or more platforms, supports game modes and can be part of
+a series. Its text attributes come from different sources: the store description from Steam,
+and the summary, gameplay, plot and critical reception from Wikipedia, when the game has an
+article.
+
+\begin{figure}[tb]
+  \centering
+  \includegraphics[width=0.84\linewidth]{figures/domain_model.pdf}
+  \caption{Conceptual model of the domain (UML class diagram).}
+  \label{fig:uml}
+\end{figure}
+
+\begin{figure*}[t]
+  \centering
+  \begin{minipage}[t]{0.32\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/releases_by_year.pdf}
+    \caption{Number of games per release year.}
+    \label{fig:years}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.32\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/genre_share_by_year.pdf}
+    \caption{Share of each year's games with each of the three most common genres.}
+    \label{fig:genretime}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.32\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/wikipedia_coverage_by_reviews.pdf}
+    \caption{Share of games with a Wikipedia article, by number of user reviews.}
+    \label{fig:coverage}
+  \end{minipage}
+\end{figure*}
+
+\section{Data Characterization}
+\label{sec:characterization}
+
+This section describes the final collection.
+
+\subsection{Documents}
+Each document is one game: its Steam data plus, when available, its Wikidata facts and
+Wikipedia sections. The collection has \numDocuments{} games, released between \minYear{} and
+\maxYear{}. Almost all games have a genre, but only \pctTags\% have user tags. Of all games,
+\pctWikidata\% are linked to Wikidata and \pctWikipedia\% (\numWikipedia{} games) have a
+Wikipedia article.
+
+\subsection{Text fields}
+A typical Steam description has \medianDescWords{} words, while a Wikipedia article has
+\medianWikiWords{}, about \ratioWikiSteam{} times more. Only \pctWikiPlot\% of the articles have
+a plot section, because many games have no story.
+
+\subsection{Genres over time and Wikipedia coverage}
+Figure~\ref{fig:genretime} shows that \emph{Indie} grew from under 30\% of the games released
+in 2010 to about 70\% since 2015, and \emph{Casual} more than doubled after 2013. We think this
+is because Steam made it easier for small studios to publish games, first with Steam
+Greenlight and then with Steam Direct~\cite{gamedeveloper2017direct}. Since Indie and Casual
+are so common, they do not help much to tell games apart.
+
+Figure~\ref{fig:coverage} shows that about 1\% of the games without reviews have a Wikipedia
+article, against about 80\% of those with more than 10{,}000. So Wikipedia mostly covers
+popular games.
+
+\subsection{Text analysis}
+After removing stop words, the collection has \numUniqueTerms{} different terms, and about
+half of them appear only once, as expected from Zipf's law~\cite{zipf1949human}. The most
+common Steam terms are promotional (\emph{world}, \emph{new}, \emph{unique}), while the most
+common Wikipedia terms are about releases (\emph{released}, \emph{version}). Some words are
+typical of a genre, like \emph{relaxing} and \emph{puzzle} for Casual.
+
+\section{Information Needs}
+\label{sec:needs}
+
+Each need is a different kind of search: a mood (IN1), a way of playing (IN2), a setting (IN3)
+and a search with filters (IN4). For each need we wrote a query and what makes a game
+relevant. Games are judged against the need, not the query.
+
+\begin{description}[leftmargin=0pt,itemsep=1pt,topsep=2pt]
+\item[IN1 Relaxing games without combat.] Calm games to play when tired.
+\emph{Relevant:} cozy, creative, farming, puzzle or building games with no fighting.
+\emph{Not relevant:} games that look casual but are based on combat, and desktop utilities.
+Query: [relaxing cozy peaceful no combat].
+\item[IN2 Cooperative survival.] Survival games that friends can play together online.
+\emph{Relevant:} survival or crafting games with an online co-op mode.
+\emph{Not relevant:} single-player, LAN-only or only competitive games.
+Query: [co-op survival crafting base building friends].
+\item[IN3 Feudal Japan.] Games set in feudal Japan or in Japanese folklore.
+\emph{Relevant:} the setting is historical or mythological Japan.
+\emph{Not relevant:} games made in Japan but set elsewhere, or mostly set in other eras.
+Query: [samurai feudal japan shogun ninja].
+\item[IN4 Good horror games for Linux.] Horror games that run on Linux and that players liked.
+\emph{Relevant:} games where horror is the main experience.
+\emph{Not relevant:} games of another genre that only have a horror theme or tag.
+Query: [psychological horror atmosphere fear], with filters: runs on Linux, at least 85\%
+positive reviews and at least 100 reviews.
+\end{description}
+
+\section{Indexing}
+\label{sec:indexing}
+
+We use Apache Solr~\cite{solr} in a Docker container. Each game is one Solr document, with its
+\texttt{appid} as ID. Table~\ref{tab:fields} lists all the indexed fields. Text fields are used
+for searching. The other fields are used for filters, like the Linux and review filters of IN4.
+Genres and tags are indexed twice: as exact values for filters and, with a copy field, as text
+for searching. This way the word \emph{survival} in a query can match the tag
+\emph{Survival}. We did not index the Wikipedia development section, because it is about how
+the game was made.
+
+\begin{table}[tb]
+\caption{Indexed fields of a game document, the same in both schemas. * = several values.}
+\label{tab:fields}
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Solr type & Fields \\
+\midrule
+\texttt{string} & \texttt{id}, \texttt{wiki\_title}, \texttt{developers}*, \texttt{publishers}*, \texttt{genres}*, \texttt{tags}*, \texttt{game\_modes}*, \texttt{series}* \\
+\texttt{game\_text} & \texttt{name}, \texttt{description}, \texttt{short\_description}, \texttt{wiki\_lead}, \texttt{wiki\_gameplay}, \texttt{wiki\_plot}, \texttt{wiki\_reception}, \texttt{genres\_text}*, \texttt{tags\_text}* \\
+\texttt{pdate} & \texttt{release\_date} \\
+\texttt{pint} & \texttt{release\_year}, \texttt{positive}, \texttt{negative}, \texttt{total\_reviews}, \texttt{metacritic\_score} \\
+\texttt{pfloat} & \texttt{price}, \texttt{positive\_ratio} \\
+\texttt{boolean} & \texttt{windows}, \texttt{mac}, \texttt{linux}, \texttt{has\_wikipedia} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[tb]
+\caption{Text analysis of the \texttt{game\_text} type, the same for documents and queries.}
+\label{tab:analyzers}
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Schema & Tokenizer and filters, in order \\
+\midrule
+simple & StandardTokenizer $\rightarrow$ LowerCase \\
+English & StandardTokenizer $\rightarrow$ LowerCase $\rightarrow$ ASCIIFolding $\rightarrow$ EnglishPossessive $\rightarrow$ Stop $\rightarrow$ PorterStem \\
+\midrule
+Example & \emph{Crafting the players' bases} \\
+simple & crafting \textbar{} the \textbar{} players \textbar{} bases \\
+English & craft \textbar{} player \textbar{} base \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+We made two schemas that only differ in how text is processed (Table~\ref{tab:analyzers}). The
+\emph{simple} schema splits the text into words and puts them in lowercase. It is our baseline,
+because it is the least processing that still ignores case: it keeps every word, including
+\emph{no}, and every word form. The \emph{English} schema also removes accents and stop words,
+and reduces each word to its stem with the Porter stemmer~\cite{porter1980suffix}. So
+\emph{crafting} and \emph{craft} become the same word. The order of the filters matters.
+Lowercase comes first, so the next filters see one form of each word. ASCII folding removes
+accents, so \emph{Pokémon} matches \emph{pokemon}, and the possessive filter removes
+\emph{'s}. Stop words are removed before stemming, because the stop list has full words (after
+stemming, \emph{was} would become \emph{wa} and no longer match it). The stemmer comes last.
+In the Analysis page of the Solr Admin, \emph{Crafting the players' bases} becomes
+\emph{crafting the players bases} in the simple schema and \emph{craft player base} in the
+English one.
+
+Our script creates one Solr core per schema and sends all the \numDocuments{} documents.
+Indexing takes about 30 seconds per core.
+
+\section{Retrieval}
+\label{sec:retrieval}
+
+We compare two setups (Table~\ref{tab:setups}). Both use the eDisMax query parser of Solr.
+It takes a free-text query and searches several fields at once, with a weight for each field.
+The \emph{simple} setup is our baseline. It only searches the name and the store description,
+with no weights. The \emph{boosted} setup uses the English core and also searches the tags,
+the genres and the Wikipedia sections. We gave more weight to the name (3) and the tags (2),
+because they say a lot about the game, and less weight to the Wikipedia introduction (0.5),
+because it is mostly about release dates and sales. We also used the phrase boost
+(\texttt{pf}), which gives a higher score when the query words appear together. Both setups
+use the same query and filters for each need.
+
+\begin{table}[tb]
+\caption{Retrieval setups (eDisMax parameters).}
+\label{tab:setups}
+\small
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash\ttfamily}X@{}}
+\toprule
+\multicolumn{2}{@{}l}{\emph{simple} setup, simple schema} \\
+qf & name description \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{boosted} setup, English schema} \\
+qf & name\textasciicircum{}3 tags\_text\textasciicircum{}2 genres\_text description wiki\_gameplay wiki\_plot wiki\_lead\textasciicircum{}0.5 \\
+pf & description\textasciicircum{}2 tags\_text\textasciicircum{}2 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Evaluation}
+\label{sec:evaluation}
+
+We compared the two setups on the four needs, judging the results by hand.
+
+\subsection{Method}
+\label{sec:method}
+For each need we joined the top 10 results of the two setups in one list, without repeated
+games, which gave 69 games. We judged each game as relevant (1) or not (0) with the criteria
+of Section~\ref{sec:needs}, by reading its Steam page and its Wikipedia article. The doubtful
+cases were discussed in the group.
+
+For the final comparison (Section~\ref{sec:results}) we used the same method with more setups:
+the top 20 of the six main setups and of the final system, and the top 10 of the other ablation
+setups: a pool of \mThreePairs{} games, of which \mThreeRelevant{} are relevant. The list is shuffled and does
+not show the setup or the rank, and games outside the pool count as not relevant. We also
+used the Steam categories, which say if a game has online co-op. To check the labels, one of
+us judged again a sample of \agreeSample{} games without seeing the first labels, and
+agreed on \agreeCount{} (Cohen's $\kappa=\kappaPool{}$). The four differences were all doubtful
+cases, such as co-op that is only local, or a game with a horror theme whose main genre is
+action. After this check, two labels of this kind were changed to follow the rule used for
+similar games.
+
+Precision at 10 (P@10) is the share of relevant games in the top 10, and P@5 the same for the
+top 5. Average precision (AP) also rewards having the relevant games at the top. Since we only
+judge the first results, we compute it over the top 10:
+\[
+AP@10=\frac{1}{\min(R,10)}\sum_{i=1}^{10} rel(i)\,P@i ,
+\]
+where $rel(i)$ is 1 if the game at rank $i$ is relevant and $R$ is the number of relevant games
+of the need in the pool. We divide by $\min(R,10)$, the number of relevant games the top 10 can
+hold, so when $P@10=1$ also $AP@10=1$. MAP@10 is the mean of AP@10 over the four needs. We
+also show nDCG@10 and the precision-recall curve~\cite{manning2008introduction}.
+
+\begin{table}[tb]
+\caption{Solr setups on the 69-game pool: P@10 and AP@10 per need.}
+\label{tab:results}
+\small
+\input{tables/evaluation.tex}
+\end{table}
+
+\subsection{Results}
+\label{sec:lexical}
+Table~\ref{tab:results} shows the results. We expected the boosted setup to be better, but the
+simple setup won. Its MAP@10 is \mapSimple{} against \mapBoosted{}, and its mean P@10 is
+\ptenSimple{} against \ptenBoosted{}. The boosted setup was only better on IN4.
+Table~\ref{tab:top} shows the first three games of each setup.
+
+Most mistakes of the boosted setup come from the weight on the name. In IN2, games like
+\emph{Build \& Survive} and \emph{Sven Co-op} are in the top 10 only because their name has a
+query word, but they are not co-op survival games. In IN1 the stemmer turns \emph{peaceful}
+and \emph{peace} into the same word, so the war game \emph{Kingdom Of Peace} came fifth. The
+English schema also removes \emph{no} as a stop word, so ``no combat'' loses its meaning.
+
+In IN3 both setups did well, because words like \emph{samurai} and \emph{shogun} are very
+specific. In IN4 the boosted setup won, because the filters leave mostly well-known games that
+have a Wikipedia article. For the other needs Wikipedia did not help, since it mostly covers
+popular games. The boosted setup changes several things at once, so the ablation study of
+Section~\ref{sec:ablation} tests them one at a time.
+
+\section{Semantic Search}
+\label{sec:semantic}
+
+Solr only finds games that use the words of the query. Semantic search compares meanings
+instead, so \emph{peaceful} can match \emph{relaxing}. We use all-MiniLM-L6-v2~\cite{minilmModelCard},
+a model that turns a text into a vector of 384 numbers, so that texts with similar meanings
+have close vectors. In the \emph{dense} setup, each game is one vector, made from its name and
+store description, and games are ranked by the cosine similarity between their vector and the
+query vector. The model reads at most 256 tokens, so long descriptions are cut. The vectors of
+all \numDocuments{} games are computed once (about 20 minutes on a laptop) and stored in a file;
+a query takes less than a second. The IN4 filters are applied to the vectors as in Solr. We
+expected semantic search to help IN1 and IN2, where relevant games use other words than the
+query.
+
+\section{Individual Explorations}
+\label{sec:individual}
+
+\subsection{Passage retrieval (Álvaro Pacheco)}
+
+\textbf{Question.} Is the important part of a long description lost when the whole game is one
+vector? Descriptions often start with the story, and the part that matters to a need (e.g.,
+``play with up to four friends online'') may come later or be cut by the 256-token limit.
+
+\textbf{Method.} Each game is split into its title and windows of 160 tokens of the description,
+with 32 tokens shared between windows, so that a sentence cut at the end of one window is whole
+in the next (507{,}959 passages in total). Each passage gets its own vector, and a game gets the
+score of its best passage (\emph{passages} setup). The best passage also shows why a game was
+returned, and the interface displays it.
+
+\subsection{Hybrid search with rank fusion (Miguel Oliveira)}
+
+\textbf{Question.} Do Solr and semantic search make different mistakes, so that combining them is
+better than each one alone? Solr fails when the game uses other words, and semantic search fails
+on conditions such as \emph{no combat}.
+
+\textbf{Method.} The \emph{hybrid} setup combines the top 100 of \emph{simple} and of
+\emph{passages} with reciprocal rank fusion (RRF)~\cite{cormack2009rrf}: a game at rank $r$ in a
+list gets $1/(60+r)$ points from it, and the points of the two lists are added. RRF only uses
+ranks, so the scores of Solr and of the model do not need to be on the same scale. We used
+$k=60$, the value proposed by its authors. Two variants change one input at a time: fusion with
+\emph{dense} instead of \emph{passages}, and with \emph{boosted} instead of \emph{simple}.
+
+\section{Final Evaluation}
+\label{sec:results}
+
+\begin{table}[tb]
+\caption{Main setups and the final system, mean over the four needs (best in bold).}
+\label{tab:m3}
+\small
+\input{tables/m3_main.tex}
+\end{table}
+
+\begin{figure}[tb]
+  \centering
+  \includegraphics[width=\linewidth]{figures/m3_pr_curve.pdf}
+  \caption{Mean precision-recall curves of the main setups and the final system.}
+  \label{fig:pr}
+\end{figure}
+
+\begin{table}[tb]
+\caption{Results per need and judgments of the first ten games ($R$: relevant games in the pool).}
+\label{tab:perneed}
+\scriptsize
+\input{tables/m3_per_need.tex}
+\end{table}
+
+\begin{table}[tb]
+\caption{Ablation: each setup changes one thing in the setup it is compared with.}
+\label{tab:ablation}
+\small
+\input{tables/m3_ablation.tex}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/m3_pr_per_need.pdf}
+  \caption{Precision-recall curves per information need.}
+  \label{fig:prneed}
+\end{figure*}
+
+\begin{table*}[t]
+\caption{First three games of each main setup and of the final system per need (R relevant, N not relevant).}
+\label{tab:top}
+\scriptsize
+\input{tables/m3_top.tex}
+\end{table*}
+
+Table~\ref{tab:m3} gives the mean results of the main setups, Table~\ref{tab:perneed} the
+results per need with the judgment of each of the first ten games, and Figures~\ref{fig:pr}
+and~\ref{fig:prneed} the precision-recall curves. The curves stop near recall 0.4 because we
+judged the top 20 of each setup, while each need has 43 to 57 relevant games in the pool.
+
+\textbf{Semantic search.} The \emph{dense} setup is below the simple setup (MAP@10 \mtMapDense{}
+against \mtMapSimple{}), so semantic search alone did not help these needs. It finds games with
+other words, such as \emph{Cozy Night} first for IN1, but it also ranks \emph{Pillow Fight}
+third: the game is described as calm and cozy, and one vector for the whole game hides the
+fighting. It also cannot understand \emph{no combat}.
+
+\textbf{Passages.} Passages are below the single vector on average (MAP@10 \mtMapPassages{}
+against \mtMapDense{}), but it depends on the need. On IN2 they work well: the first five games
+are relevant (\texttt{RRRRR}), because a passage about online co-op scores high even when the
+rest of the description is about the story. On IN1 and IN3 they are worse: one passage that
+matches the mood or mentions a samurai is enough to rank a game that fails the need
+(\emph{Pillow Fight} first for IN1, \emph{Samurai Ninja Wars}, with no Japanese setting, first
+for IN3). The best passage rewards local evidence and ignores conditions about the whole game.
+
+\textbf{Fusion.} The hybrid setup has a perfect P@5 (\mtPfiveHybrid{}): all twenty first-five
+games are relevant. Over the first page it is close to the simple setup (MAP@10
+\mtMapHybrid{} against \mtMapSimple{}), with two wrong passage matches in IN4. Fusion works
+because the two lists rarely make the same mistake: in IN1, \emph{Pillow Fight} is high in
+\emph{passages} but not in \emph{simple}, so it goes down, while games high in both
+(\emph{Cozy Home}, \emph{COZY MOVING DAY}) go up. Fusing \emph{simple} with \emph{dense}
+instead keeps P@5 at \mtPfiveHybridDense{} and raises MAP@10 to \mtMapHybridDense{}, while
+fusing with \emph{boosted} drops it to \mtMapHybridBoosted{}, because the boosted mistakes enter
+the list. So the gain comes from mixing Solr and semantic search, not from the passages.
+
+\subsection{Ablation study}
+\label{sec:ablation}
+
+Each ablation setup changes one thing and keeps the rest (Table~\ref{tab:ablation}). Using the
+English analysis with the simple fields does not hurt (MAP@10 \mtMapEnglishBasic{} against
+\mtMapSimple{}), so stemming and stop words are not why the boosted setup lost. Adding the
+boosted fields and weights to the simple analysis lowers MAP@10 to \mtMapSimpleFields{}.
+Removing the phrase boost changes nothing: with queries of five or six words, few games have
+the whole query as a phrase. Lowering the name weight from 3 to 1 raises the boosted setup from
+\mtMapBoosted{} to \mtMapBoostedNoname{}, the largest improvement we observed in the
+ablation study. A high title weight can reward a single query word (\emph{Co-op},
+\emph{Survive}, \emph{Peace}) even when the game falls short of the full need.
+
+\textbf{Tuned hybrid.} After the ablation, we fused the boosted setup with name weight 1 and the
+passages. This \emph{tuned} setup has a P@10 of \mtPtenTuned{} but a lower MAP@10
+(\mtMapTuned{}), because both of its lists put \emph{Cozy Desktop} at the top of IN1. Fusion
+helps when its two lists make different mistakes.
+
+\textbf{Final system.} We chose the fusion of \emph{simple} and \emph{dense} as the final
+system because we prioritise the first five results. It achieved P@5 of \mtPfiveHybridDense{}
+compared with \mtPfiveBoostedNoname{} for the lexical variant with title weight 1.
+That lexical variant had a higher MAP@10 (\mtMapBoostedNoname{} versus \mtMapHybridDense{}).
+With four needs, these differences reflect a few changes in the ranking. The web interface
+(step 13 in Figure~\ref{fig:dfd}) uses this setup by default, lets the user choose the other setups and the
+Linux and review filters, and shows under each result the part of the description closest to
+the query.
+
+\textbf{Limitations.} With four needs and one main judge, the results describe these needs and
+not every search. Relevant games outside the pool are unknown, and the model and the RRF
+constant were not tuned.
+
+
+\section{Conclusions}
+\label{sec:conclusions}
+
+We built a collection of \numDocuments{} Steam games linked to Wikidata and Wikipedia by the
+Steam ID. Most games are recent Indie games, and Wikipedia covers mostly popular ones, so for
+most games the store description is the only text. In Solr, the simple setup got a better MAP
+than the setup with more fields and weights. Lowering the title weight gave the largest
+improvement in the ablation study. Semantic search alone scored below the simple baseline.
+Passages helped on online co-op, where the relevant evidence can appear in one part of the
+description. We chose the simple and dense fusion for its precision in the first five
+results. The lexical variant with title weight 1 achieved the higher MAP@10. The hybrid could
+still be improved by handling queries with \emph{no}, for example by removing
+games with a \emph{Combat} tag, and by re-ranking the first results with a stronger model. A
+larger evaluation, with more needs and more judges, would also make the comparison more
+reliable.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}

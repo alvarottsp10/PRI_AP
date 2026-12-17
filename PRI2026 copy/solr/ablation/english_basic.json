@@ -1,0 +1,11 @@
+{
+  "name": "english_basic",
+  "core": "games_english",
+  "description": "Ablation: English analysis only, same fields as simple (name description), no boosts",
+  "params": {
+    "defType": "edismax",
+    "qf": "name description",
+    "fl": "id,name,score",
+    "rows": 10
+  }
+}

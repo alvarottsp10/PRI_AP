@@ -1,0 +1,270 @@
+{
+  "IN1": {
+    "query": "relaxing cozy peaceful no combat",
+    "fq": [],
+    "results": [
+      {
+        "id": "3157220",
+        "name": "Cozy Desktop: Relaxing Weather and Atmosphere",
+        "score": 0.031054405392392875,
+        "rank": 1
+      },
+      {
+        "id": "4244170",
+        "name": "Cozy Home",
+        "score": 0.030117753623188408,
+        "rank": 2
+      },
+      {
+        "id": "3574760",
+        "name": "Cozy Sanctuary",
+        "score": 0.027598020555767037,
+        "rank": 3
+      },
+      {
+        "id": "5240790",
+        "name": "Cozy and Tidy",
+        "score": 0.027272727272727275,
+        "rank": 4
+      },
+      {
+        "id": "2965380",
+        "name": "Relaxing Simulator",
+        "score": 0.027263007840342125,
+        "rank": 5
+      },
+      {
+        "id": "3159090",
+        "name": "Cozy Night",
+        "score": 0.026129032258064518,
+        "rank": 6
+      },
+      {
+        "id": "4851420",
+        "name": "Cozy Cleanup",
+        "score": 0.025987006496751626,
+        "rank": 7
+      },
+      {
+        "id": "2054740",
+        "name": "Cozy Time",
+        "score": 0.025188536953242836,
+        "rank": 8
+      },
+      {
+        "id": "4538860",
+        "name": "COZY MOVING DAY",
+        "score": 0.024877149877149878,
+        "rank": 9
+      },
+      {
+        "id": "3736040",
+        "name": "Cozy Farm",
+        "score": 0.023809523809523808,
+        "rank": 10
+      }
+    ]
+  },
+  "IN2": {
+    "query": "co-op survival crafting base building friends",
+    "fq": [],
+    "results": [
+      {
+        "id": "1923920",
+        "name": "Base Craft: Desolate Survival",
+        "score": 0.032018442622950824,
+        "rank": 1
+      },
+      {
+        "id": "3236110",
+        "name": "Highrisers Couch Co-Op",
+        "score": 0.031054405392392875,
+        "rank": 2
+      },
+      {
+        "id": "366090",
+        "name": "Colony Survival",
+        "score": 0.024448419797257006,
+        "rank": 3
+      },
+      {
+        "id": "1481680",
+        "name": "Lab Craft Survival",
+        "score": 0.02441520467836257,
+        "rank": 4
+      },
+      {
+        "id": "1140130",
+        "name": "Survival Vacancy",
+        "score": 0.022767295597484277,
+        "rank": 5
+      },
+      {
+        "id": "2516770",
+        "name": "My First Craft Survival",
+        "score": 0.022058823529411763,
+        "rank": 6
+      },
+      {
+        "id": "1963370",
+        "name": "No One Survived",
+        "score": 0.019066286528866716,
+        "rank": 7
+      },
+      {
+        "id": "574180",
+        "name": "Rem Survival",
+        "score": 0.019027654599693623,
+        "rank": 8
+      },
+      {
+        "id": "1509800",
+        "name": "MAK: Survival",
+        "score": 0.017773253993109927,
+        "rank": 9
+      },
+      {
+        "id": "2570210",
+        "name": "Eden Crafters",
+        "score": 0.01639344262295082,
+        "rank": 10
+      }
+    ]
+  },
+  "IN3": {
+    "query": "samurai feudal japan shogun ninja",
+    "fq": [],
+    "results": [
+      {
+        "id": "1918520",
+        "name": "Ninja Village",
+        "score": 0.03128054740957967,
+        "rank": 1
+      },
+      {
+        "id": "1676090",
+        "name": "Destroy The Shogun",
+        "score": 0.02857142857142857,
+        "rank": 2
+      },
+      {
+        "id": "327950",
+        "name": "Sword of the Samurai",
+        "score": 0.027745885954841176,
+        "rank": 3
+      },
+      {
+        "id": "1672350",
+        "name": "First Samurai",
+        "score": 0.027479766610201392,
+        "rank": 4
+      },
+      {
+        "id": "2701840",
+        "name": "Samurai Ninja Wars",
+        "score": 0.027146130794993832,
+        "rank": 5
+      },
+      {
+        "id": "2287100",
+        "name": "Paths of Fight: Samurai",
+        "score": 0.025603392041748205,
+        "rank": 6
+      },
+      {
+        "id": "1591530",
+        "name": "SAMURAI WARRIORS 5",
+        "score": 0.023709315375982042,
+        "rank": 7
+      },
+      {
+        "id": "2084000",
+        "name": "Shogun Showdown",
+        "score": 0.023685515873015872,
+        "rank": 8
+      },
+      {
+        "id": "73210",
+        "name": "Sengoku",
+        "score": 0.023501762632197415,
+        "rank": 9
+      },
+      {
+        "id": "2010160",
+        "name": "SHOGUN",
+        "score": 0.02312889812889813,
+        "rank": 10
+      }
+    ]
+  },
+  "IN4": {
+    "query": "psychological horror atmosphere fear",
+    "fq": [
+      "linux:true",
+      "positive_ratio:[0.85 TO *]",
+      "total_reviews:[100 TO *]"
+    ],
+    "results": [
+      {
+        "id": "1959390",
+        "name": "Fear the Spotlight",
+        "score": 0.03252247488101534,
+        "rank": 1
+      },
+      {
+        "id": "391720",
+        "name": "Layers of Fear (2016)",
+        "score": 0.03252247488101534,
+        "rank": 2
+      },
+      {
+        "id": "214490",
+        "name": "Alien: Isolation",
+        "score": 0.030776515151515152,
+        "rank": 3
+      },
+      {
+        "id": "460430",
+        "name": "The Letter - Horror Visual Novel",
+        "score": 0.029273504273504274,
+        "rank": 4
+      },
+      {
+        "id": "431700",
+        "name": "Age of Fear 3: The Legend",
+        "score": 0.02854251012145749,
+        "rank": 5
+      },
+      {
+        "id": "22120",
+        "name": "Penumbra: Black Plague Gold Edition",
+        "score": 0.028083267871170464,
+        "rank": 6
+      },
+      {
+        "id": "932220",
+        "name": "IMMURE",
+        "score": 0.027799227799227798,
+        "rank": 7
+      },
+      {
+        "id": "57300",
+        "name": "Amnesia: The Dark Descent",
+        "score": 0.026500526500526502,
+        "rank": 8
+      },
+      {
+        "id": "351480",
+        "name": "Age of Fear: The Undead King",
+        "score": 0.025833333333333333,
+        "rank": 9
+      },
+      {
+        "id": "3676960",
+        "name": "THE LAST TRAIN: Baquedano",
+        "score": 0.02571241401899771,
+        "rank": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Need & Run & P@10 & AP@10 & Top ten \\
+\midrule
+IN1 ($R=53$) & Simple & 0.9 & 0.835 & \texttt{RRRRNRRRRR} \\
+ & Boosted & 0.6 & 0.403 & \texttt{RNRNNRRRRN} \\
+ & Dense & 0.7 & 0.571 & \texttt{RRNRRNRRNR} \\
+ & Passages & 0.6 & 0.357 & \texttt{NRRRNNNRRR} \\
+ & Hybrid & 0.9 & 0.890 & \texttt{RRRRRRRRNR} \\
+ & Tuned hybrid & 0.8 & 0.598 & \texttt{NRRRRRRNRR} \\
+ & Final (simple+dense) & 0.9 & 0.900 & \texttt{RRRRRRRRRN} \\
+\midrule
+IN2 ($R=57$) & Simple & 1.0 & 1.000 & \texttt{RRRRRRRRRR} \\
+ & Boosted & 0.5 & 0.320 & \texttt{RNNRNRRRNN} \\
+ & Dense & 0.6 & 0.416 & \texttt{RNRNRRNRNR} \\
+ & Passages & 0.6 & 0.560 & \texttt{RRRRRNNNNR} \\
+ & Hybrid & 1.0 & 1.000 & \texttt{RRRRRRRRRR} \\
+ & Tuned hybrid & 1.0 & 1.000 & \texttt{RRRRRRRRRR} \\
+ & Final (simple+dense) & 0.8 & 0.743 & \texttt{RRRRRNRNRR} \\
+\midrule
+IN3 ($R=49$) & Simple & 1.0 & 1.000 & \texttt{RRRRRRRRRR} \\
+ & Boosted & 0.9 & 0.890 & \texttt{RRRRRRRRNR} \\
+ & Dense & 0.8 & 0.767 & \texttt{RRRRRRNRNR} \\
+ & Passages & 0.7 & 0.443 & \texttt{NRRNRRNRRR} \\
+ & Hybrid & 0.9 & 0.866 & \texttt{RRRRRRNRRR} \\
+ & Tuned hybrid & 0.9 & 0.815 & \texttt{RRRNRRRRRR} \\
+ & Final (simple+dense) & 1.0 & 1.000 & \texttt{RRRRRRRRRR} \\
+\midrule
+IN4 ($R=43$) & Simple & 0.8 & 0.762 & \texttt{RRRRRNRRRN} \\
+ & Boosted & 1.0 & 1.000 & \texttt{RRRRRRRRRR} \\
+ & Dense & 0.9 & 0.790 & \texttt{RRNRRRRRRR} \\
+ & Passages & 0.8 & 0.716 & \texttt{RRRRNRNRRR} \\
+ & Hybrid & 0.8 & 0.776 & \texttt{RRRRRRNRRN} \\
+ & Tuned hybrid & 1.0 & 1.000 & \texttt{RRRRRRRRRR} \\
+ & Final (simple+dense) & 1.0 & 1.000 & \texttt{RRRRRRRRRR} \\
+\bottomrule
+\end{tabular}

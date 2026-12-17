@@ -1,0 +1,270 @@
+{
+  "IN1": {
+    "query": "relaxing cozy peaceful no combat",
+    "fq": [],
+    "results": [
+      {
+        "id": "2965380",
+        "name": "Relaxing Simulator",
+        "score": 8.963623,
+        "rank": 1
+      },
+      {
+        "id": "2071500",
+        "name": "Islands of Insight",
+        "score": 8.892788,
+        "rank": 2
+      },
+      {
+        "id": "3613170",
+        "name": "Dino & Chill",
+        "score": 8.623635,
+        "rank": 3
+      },
+      {
+        "id": "3157220",
+        "name": "Cozy Desktop: Relaxing Weather and Atmosphere",
+        "score": 8.43544,
+        "rank": 4
+      },
+      {
+        "id": "3193980",
+        "name": "Place Icebergs Apart",
+        "score": 8.415174,
+        "rank": 5
+      },
+      {
+        "id": "3207280",
+        "name": "A Robot's Tiny Adventure",
+        "score": 8.344444,
+        "rank": 6
+      },
+      {
+        "id": "3002060",
+        "name": "Brass",
+        "score": 8.278317,
+        "rank": 7
+      },
+      {
+        "id": "1937670",
+        "name": "Melobot - A Last Song",
+        "score": 8.250355,
+        "rank": 8
+      },
+      {
+        "id": "2423270",
+        "name": "Pilo and the Holobook",
+        "score": 8.250355,
+        "rank": 9
+      },
+      {
+        "id": "2256880",
+        "name": "Duplicado",
+        "score": 8.188768,
+        "rank": 10
+      }
+    ]
+  },
+  "IN2": {
+    "query": "co-op survival crafting base building friends",
+    "fq": [],
+    "results": [
+      {
+        "id": "671640",
+        "name": "Deadburg",
+        "score": 17.110348,
+        "rank": 1
+      },
+      {
+        "id": "1601330",
+        "name": "Survival Machine",
+        "score": 16.824007,
+        "rank": 2
+      },
+      {
+        "id": "1662710",
+        "name": "Oldowan",
+        "score": 16.740866,
+        "rank": 3
+      },
+      {
+        "id": "2372030",
+        "name": "Aurendor",
+        "score": 16.709835,
+        "rank": 4
+      },
+      {
+        "id": "1169040",
+        "name": "Necesse",
+        "score": 16.679583,
+        "rank": 5
+      },
+      {
+        "id": "2159650",
+        "name": "Drift: Space Survival",
+        "score": 16.619482,
+        "rank": 6
+      },
+      {
+        "id": "648800",
+        "name": "Raft",
+        "score": 16.54785,
+        "rank": 7
+      },
+      {
+        "id": "1159690",
+        "name": "Voidtrain",
+        "score": 16.415922,
+        "rank": 8
+      },
+      {
+        "id": "815370",
+        "name": "Green Hell",
+        "score": 16.40207,
+        "rank": 9
+      },
+      {
+        "id": "1355780",
+        "name": "Crushed",
+        "score": 16.291338,
+        "rank": 10
+      }
+    ]
+  },
+  "IN3": {
+    "query": "samurai feudal japan shogun ninja",
+    "fq": [],
+    "results": [
+      {
+        "id": "34330",
+        "name": "Total War: SHOGUN 2",
+        "score": 17.67133,
+        "rank": 1
+      },
+      {
+        "id": "418240",
+        "name": "Shadow Tactics: Blades of the Shogun",
+        "score": 17.510075,
+        "rank": 2
+      },
+      {
+        "id": "228960",
+        "name": "Skulls of the Shogun",
+        "score": 17.487614,
+        "rank": 3
+      },
+      {
+        "id": "3272300",
+        "name": "Yasuke Simulator",
+        "score": 16.72361,
+        "rank": 4
+      },
+      {
+        "id": "3846830",
+        "name": "Total War: SHOGUN 2 - Complete Edition",
+        "score": 16.472837,
+        "rank": 5
+      },
+      {
+        "id": "1918520",
+        "name": "Ninja Village",
+        "score": 16.307278,
+        "rank": 6
+      },
+      {
+        "id": "485360",
+        "name": "Disgraced",
+        "score": 15.71821,
+        "rank": 7
+      },
+      {
+        "id": "201271",
+        "name": "A Total War Saga: FALL OF THE SAMURAI",
+        "score": 15.697969,
+        "rank": 8
+      },
+      {
+        "id": "73210",
+        "name": "Sengoku",
+        "score": 15.475965,
+        "rank": 9
+      },
+      {
+        "id": "946500",
+        "name": "Waifu Hunter - Episode 1 : The Runaway Samurai",
+        "score": 15.471992,
+        "rank": 10
+      }
+    ]
+  },
+  "IN4": {
+    "query": "psychological horror atmosphere fear",
+    "fq": [
+      "linux:true",
+      "positive_ratio:[0.85 TO *]",
+      "total_reviews:[100 TO *]"
+    ],
+    "results": [
+      {
+        "id": "1959390",
+        "name": "Fear the Spotlight",
+        "score": 9.316303,
+        "rank": 1
+      },
+      {
+        "id": "282140",
+        "name": "SOMA",
+        "score": 8.946648,
+        "rank": 2
+      },
+      {
+        "id": "214490",
+        "name": "Alien: Isolation",
+        "score": 8.697252,
+        "rank": 3
+      },
+      {
+        "id": "391720",
+        "name": "Layers of Fear (2016)",
+        "score": 8.628274,
+        "rank": 4
+      },
+      {
+        "id": "22120",
+        "name": "Penumbra: Black Plague Gold Edition",
+        "score": 8.284373,
+        "rank": 5
+      },
+      {
+        "id": "250380",
+        "name": "Knock-knock",
+        "score": 8.232252,
+        "rank": 6
+      },
+      {
+        "id": "558450",
+        "name": "Fibrillation HD",
+        "score": 7.842453,
+        "rank": 7
+      },
+      {
+        "id": "1045720",
+        "name": "The Coma 2: Vicious Sisters",
+        "score": 7.827095,
+        "rank": 8
+      },
+      {
+        "id": "3676960",
+        "name": "THE LAST TRAIN: Baquedano",
+        "score": 7.82283,
+        "rank": 9
+      },
+      {
+        "id": "1046820",
+        "name": "I'm on Observation Duty",
+        "score": 7.4714227,
+        "rank": 10
+      }
+    ]
+  }
+}

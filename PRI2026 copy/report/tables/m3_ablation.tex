@@ -1,0 +1,12 @@
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Change & vs & P@10 & MAP@10 & $\Delta$MAP \\
+\midrule
+English analysis, same fields & Simple & 0.950 & 0.911 & +0.012 \\
+Boosted fields, simple analysis & Simple & 0.800 & 0.710 & -0.189 \\
+Boosted without phrase boost & Boosted & 0.750 & 0.653 & +0.000 \\
+Boosted with name weight 1 & Boosted & 0.950 & 0.927 & +0.274 \\
+Fusion with dense, not passages & Hybrid & 0.925 & 0.911 & +0.028 \\
+Fusion with boosted, not simple & Hybrid & 0.800 & 0.685 & -0.198 \\
+\bottomrule
+\end{tabular}

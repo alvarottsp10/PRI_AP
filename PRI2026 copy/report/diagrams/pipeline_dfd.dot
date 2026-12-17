@@ -1,0 +1,52 @@
+digraph DFD {
+  layout=neato; splines=true; overlap=true; pad=0.05;
+  node [fontname="Helvetica", fontsize=10, color="#52514e", penwidth=0.9, margin="0.08,0.04"];
+  edge [fontname="Helvetica", fontsize=8, color="#52514e", fontcolor="#52514e", arrowsize=0.6, penwidth=0.9];
+
+  // External entities
+  node [shape=box, style="filled", fillcolor="#d6e6f8", color="#2a78d6"];
+  kaggle [pos="0,3.2!", label="Kaggle\nSteam Games Dataset"];
+  wdqs   [pos="0,1.3!", label="Wikidata\nQuery Service"];
+  wpapi  [pos="12.4,1.3!", label="Wikipedia\nMediaWiki API"];
+
+  // Processes (step, script, main operations)
+  node [shape=box, style="rounded,filled", fillcolor="#fde2d6", color="#eb6834"];
+  p1 [pos="2.5,3.2!", label=<<b>1. Download</b> <font point-size="8">download_steam.py</font><br/><font point-size="8">Kaggle API, version 64, SHA-256</font>>];
+  p2 [pos="7.1,3.2!", label=<<b>2. Clean &amp; filter</b> <font point-size="8">process.py</font><br/><font point-size="8">strip HTML; drop empty or &lt;20 words;<br/>keep English (langid.py); drop duplicates;<br/>dates to ISO 8601</font>>];
+  p3 [pos="3.3,1.3!", label=<<b>3. Collect Wikidata</b> <font point-size="8">collect_wikidata.py</font><br/><font point-size="8">SPARQL: items with Steam ID (P1733),<br/>Wikipedia title, game modes, series</font>>];
+  p4 [pos="9.3,1.3!", label=<<b>4. Collect Wikipedia</b> <font point-size="8">collect_wikipedia.py</font><br/><font point-size="8">50 titles per request,<br/>follow redirects</font>>];
+  p5 [pos="9.3,-0.4!", label=<<b>5. Parse sections</b> <font point-size="8">process_wikipedia.py</font><br/><font point-size="8">remove templates, references, tables;<br/>headings to lead/gameplay/plot/reception</font>>];
+  p6 [pos="3.3,-0.4!", label=<<b>6. Link</b> <font point-size="8">link.py</font><br/><font point-size="8">appid = P1733, title = sitelink;<br/>one document per game</font>>];
+  p7 [pos="0.2,-2.0!", label=<<b>7. Characterize</b><br/><font point-size="8">characterize.py, visualize.py</font>>];
+  p8 [pos="5.6,-2.0!", label=<<b>8. Index</b> <font point-size="8">solr_index.py</font><br/><font point-size="8">one core per setup;<br/>schema API, batches of 5,000</font>>];
+  p9 [pos="10.6,-2.0!", label=<<b>9. Query &amp; evaluate (M2)</b><br/><font point-size="8">solr_query.py, build_pool.py, evaluate.py</font>>];
+  p10 [pos="3.3,-3.7!", label=<<b>10. Encode</b> <font point-size="8">semantic_index.py</font><br/><font point-size="8">MiniLM; 1 vector per game and per<br/>160-token passage (32 overlap)</font>>];
+  p11 [pos="8.6,-3.7!", label=<<b>11. Search &amp; fuse</b> <font point-size="8">search_m3.py</font><br/><font point-size="8">lexical, dense, passages (max),<br/>RRF fusion, ablation runs</font>>];
+  p12 [pos="8.6,-5.2!", label=<<b>12. Pool &amp; evaluate</b> <font point-size="8">evaluate_m3.py</font><br/><font point-size="8">depth 20 / 10 pool, P@k, MAP@10,<br/>nDCG@10, PR curves, kappa</font>>];
+  p13 [pos="3.3,-5.2!", label=<<b>13. Web interface</b> <font point-size="8">app.py</font><br/><font point-size="8">five methods, filters,<br/>best passage per result</font>>];
+
+  // Data stores
+  node [shape=box, style="filled", fillcolor="#f2f1ee", color="#52514e"];
+  d1 [pos="4.4,3.2!", label="D1  games.json"];
+  d2 [pos="10.9,3.2!", label="D2  games_clean.jsonl"];
+  d3 [pos="6.4,1.3!", label="D3  wikidata_games.jsonl"];
+  d4 [pos="12.4,0.4!", label="D4  wikipedia_pages.jsonl"];
+  d5 [pos="6.4,-0.4!", label="D5  wikipedia_clean.jsonl"];
+  d6 [pos="3.3,-1.2!", label="D6  games_linked.jsonl"];
+  d7 [pos="0.2,-2.8!", label="D7  statistics, figures"];
+  d8 [pos="8.1,-2.0!", label="D8  Solr cores"];
+  d9 [pos="10.6,-2.8!", label="D9  M2 runs, judgments, metrics"];
+  d10 [pos="6.0,-3.7!", label="D10  vector index\nsemantic.npz"];
+  d11 [pos="11.8,-3.7!", label="D11  runs (11)"];
+  d12 [pos="11.8,-5.2!", label="D12  judgments, metrics,\ntables, figures"];
+
+  kaggle -> p1; p1 -> d1; d1 -> p2; p2 -> d2;
+  d2 -> p3 [label="appids"]; wdqs -> p3 [label="JSON"];
+  p3 -> d3; d3 -> p4 [label="titles"]; wpapi -> p4 [label="wikitext"]; p4 -> d4;
+  d4 -> p5; p5 -> d5;
+  d5 -> p6; d3 -> p6; d2 -> p6;
+  p6 -> d6; d6 -> p7; p7 -> d7;
+  d6 -> p8; p8 -> d8; d8 -> p9; p9 -> d9;
+  d6 -> p10; p10 -> d10; d10 -> p11; d8 -> p11; p11 -> d11; d11 -> p12; p12 -> d12;
+  d10 -> p13; d8 -> p13;
+}

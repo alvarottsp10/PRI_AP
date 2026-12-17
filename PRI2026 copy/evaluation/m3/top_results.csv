@@ -1,0 +1,141 @@
+setup,need,rank,appid,name,score,relevant
+simple,IN1,1,2965380,Relaxing Simulator,11.194903,1
+simple,IN1,2,4538860,COZY MOVING DAY,9.515668,1
+simple,IN1,3,2991110,Wilderless: Meadowfell,8.677911,1
+simple,IN1,4,4774600,Farming Chillhood,8.556971,1
+simple,IN1,5,4923700,Tiny Desktop Birds,8.458753,0
+simple,IN2,1,1509800,MAK: Survival,13.938616,1
+simple,IN2,2,3727820,Dustward,13.751642,1
+simple,IN2,3,1923920,Base Craft: Desolate Survival,12.671593,1
+simple,IN2,4,1048280,UNKNOWN REGION,12.522853,1
+simple,IN2,5,1621070,DeadPoly,12.426169,1
+simple,IN3,1,3846830,Total War: SHOGUN 2 - Complete Edition,17.166836,1
+simple,IN3,2,73210,Sengoku,15.901869,1
+simple,IN3,3,946500,Waifu Hunter - Episode 1 : The Runaway Samurai,15.778751,1
+simple,IN3,4,1918520,Ninja Village,15.171293,1
+simple,IN3,5,372150,Yasai Ninja,15.131462,1
+simple,IN4,1,22120,Penumbra: Black Plague Gold Edition,7.7409782,1
+simple,IN4,2,1959390,Fear the Spotlight,6.3282647,1
+simple,IN4,3,3676960,THE LAST TRAIN: Baquedano,5.7468977,1
+simple,IN4,4,932220,IMMURE,4.9654937,1
+simple,IN4,5,214490,Alien: Isolation,4.7160654,1
+boosted,IN1,1,2965380,Relaxing Simulator,16.972532,1
+boosted,IN1,2,3157220,Cozy Desktop: Relaxing Weather and Atmosphere,16.322842,0
+boosted,IN1,3,3373800,Relaxing Fields,15.921799,1
+boosted,IN1,4,588690,"Peace, Death!",15.568537,0
+boosted,IN1,5,2904920,Kingdom Of Peace,15.363949,0
+boosted,IN2,1,1923920,Base Craft: Desolate Survival,30.319262,1
+boosted,IN2,2,2226750,Potion Brew: Co-op,24.291203,0
+boosted,IN2,3,3793590,Build & Survive,23.133778,0
+boosted,IN2,4,670260,Solace Crafting,22.952015,1
+boosted,IN2,5,2013170,friends world,22.41098,0
+boosted,IN3,1,228960,Skulls of the Shogun,25.642574,1
+boosted,IN3,2,2733920,Cat Search in Feudal Japan,23.701778,1
+boosted,IN3,3,2084000,Shogun Showdown,22.963203,1
+boosted,IN3,4,418240,Shadow Tactics: Blades of the Shogun,22.496809,1
+boosted,IN3,5,34330,Total War: SHOGUN 2,22.193697,1
+boosted,IN4,1,1959390,Fear the Spotlight,15.813486,1
+boosted,IN4,2,391720,Layers of Fear (2016),14.166732,1
+boosted,IN4,3,1405440,The Horror Of Salazar House,11.05995,1
+boosted,IN4,4,282140,SOMA,8.946648,1
+boosted,IN4,5,460430,The Letter - Horror Visual Novel,8.716005,1
+dense,IN1,1,3159090,Cozy Night,0.6349546313285828,1
+dense,IN1,2,2965380,Relaxing Simulator,0.6216640472412109,1
+dense,IN1,3,3460950,Pillow Fight,0.6048611402511597,0
+dense,IN1,4,4244170,Cozy Home,0.5871723294258118,1
+dense,IN1,5,3468400,Log Away,0.5776455402374268,1
+dense,IN2,1,1923920,Base Craft: Desolate Survival,0.6022647619247437,1
+dense,IN2,2,3072500,Cog Foo,0.5615624785423279,0
+dense,IN2,3,659120,Survive,0.5599918365478516,1
+dense,IN2,4,5171770,Ultimate Multiplayer Survival Engine,0.5366953015327454,0
+dense,IN2,5,574180,Rem Survival,0.5354351997375488,1
+dense,IN3,1,327950,Sword of the Samurai,0.7341006994247437,1
+dense,IN3,2,1918520,Ninja Village,0.7256580591201782,1
+dense,IN3,3,1676090,Destroy The Shogun,0.7063824534416199,1
+dense,IN3,4,73210,Sengoku,0.6785991191864014,1
+dense,IN3,5,2496720,Bushido Saga: Nightmare of the Samurai,0.6673456430435181,1
+dense,IN4,1,1959390,Fear the Spotlight,0.5807318687438965,1
+dense,IN4,2,391720,Layers of Fear (2016),0.5670405030250549,1
+dense,IN4,3,420530,OneShot,0.47687801718711853,0
+dense,IN4,4,1604000,Milk outside a bag of milk outside a bag of milk,0.467859148979187,1
+dense,IN4,5,250620,Among the Sleep - Enhanced Edition,0.4653736650943756,1
+passages,IN1,1,3460950,Pillow Fight,0.6646506786346436,0
+passages,IN1,2,3159090,Cozy Night,0.6437944769859314,1
+passages,IN1,3,4428320,Perfectdom,0.6320510506629944,1
+passages,IN1,4,4244170,Cozy Home,0.6237160563468933,1
+passages,IN1,5,2054740,Cozy Time,0.6200188398361206,0
+passages,IN2,1,2570210,Eden Crafters,0.6421499252319336,1
+passages,IN2,2,3236110,Highrisers Couch Co-Op,0.6387743353843689,1
+passages,IN2,3,4346450,Stoned to Death,0.6356518268585205,1
+passages,IN2,4,1923920,Base Craft: Desolate Survival,0.6339007616043091,1
+passages,IN2,5,1340360,Polycalypse: Last bit of Hope,0.6322453022003174,1
+passages,IN3,1,2701840,Samurai Ninja Wars,0.7856480479240417,0
+passages,IN3,2,1918520,Ninja Village,0.7664308547973633,1
+passages,IN3,3,1956990,Samurai,0.7637051939964294,1
+passages,IN3,4,3153080,SAMURAI,0.7637051939964294,0
+passages,IN3,5,1342260,SAMURAI SHODOWN,0.7586283683776855,1
+passages,IN4,1,391720,Layers of Fear (2016),0.6959854364395142,1
+passages,IN4,2,1959390,Fear the Spotlight,0.5649502873420715,1
+passages,IN4,3,2380340,Hazy Mind,0.561811089515686,1
+passages,IN4,4,214490,Alien: Isolation,0.5432755351066589,1
+passages,IN4,5,431700,Age of Fear 3: The Legend,0.5387730598449707,0
+hybrid,IN1,1,4244170,Cozy Home,0.03055037313432836,1
+hybrid,IN1,2,4538860,COZY MOVING DAY,0.02964254577157803,1
+hybrid,IN1,3,4851420,Cozy Cleanup,0.027650648360030512,1
+hybrid,IN1,4,2965380,Relaxing Simulator,0.027263007840342125,1
+hybrid,IN1,5,5240790,Cozy and Tidy,0.02564935064935065,1
+hybrid,IN2,1,1923920,Base Craft: Desolate Survival,0.03149801587301587,1
+hybrid,IN2,2,3236110,Highrisers Couch Co-Op,0.030834914611005692,1
+hybrid,IN2,3,4346450,Stoned to Death,0.028531243721117136,1
+hybrid,IN2,4,2570210,Eden Crafters,0.028021349599695006,1
+hybrid,IN2,5,1509800,MAK: Survival,0.02610218048702849,1
+hybrid,IN3,1,1918520,Ninja Village,0.031754032258064516,1
+hybrid,IN3,2,73210,Sengoku,0.030621785881252923,1
+hybrid,IN3,3,1676090,Destroy The Shogun,0.027799227799227798,1
+hybrid,IN3,4,327950,Sword of the Samurai,0.02690501986276634,1
+hybrid,IN3,5,3846830,Total War: SHOGUN 2 - Complete Edition,0.025567754549556326,1
+hybrid,IN4,1,1959390,Fear the Spotlight,0.03225806451612903,1
+hybrid,IN4,2,391720,Layers of Fear (2016),0.03131881575727918,1
+hybrid,IN4,3,214490,Alien: Isolation,0.031009615384615385,1
+hybrid,IN4,4,932220,IMMURE,0.029910714285714284,1
+hybrid,IN4,5,22120,Penumbra: Black Plague Gold Edition,0.029551337359792925,1
+tuned,IN1,1,3157220,Cozy Desktop: Relaxing Weather and Atmosphere,0.03055037313432836,0
+tuned,IN1,2,2965380,Relaxing Simulator,0.027263007840342125,1
+tuned,IN1,3,4244170,Cozy Home,0.025625000000000002,1
+tuned,IN1,4,4538860,COZY MOVING DAY,0.02312889812889813,1
+tuned,IN1,5,2429090,Garden Buddies,0.020178197064989516,1
+tuned,IN2,1,2570210,Eden Crafters,0.024868018894137263,1
+tuned,IN2,2,1923920,Base Craft: Desolate Survival,0.024553571428571428,1
+tuned,IN2,3,1355780,Crushed,0.023057644110275687,1
+tuned,IN2,4,325210,Arctico,0.021776814734561216,1
+tuned,IN2,5,366090,Colony Survival,0.019440406976744186,1
+tuned,IN3,1,1918520,Ninja Village,0.03128054740957967,1
+tuned,IN3,2,73210,Sengoku,0.028985507246376812,1
+tuned,IN3,3,327950,Sword of the Samurai,0.02690501986276634,1
+tuned,IN3,4,1672350,First Samurai,0.026875901875901876,0
+tuned,IN3,5,2287100,Paths of Fight: Samurai,0.02541827541827542,1
+tuned,IN4,1,1959390,Fear the Spotlight,0.03252247488101534,1
+tuned,IN4,2,391720,Layers of Fear (2016),0.032018442622950824,1
+tuned,IN4,3,214490,Alien: Isolation,0.03149801587301587,1
+tuned,IN4,4,22120,Penumbra: Black Plague Gold Edition,0.02854251012145749,1
+tuned,IN4,5,932220,IMMURE,0.02817460317460317,1
+hybrid_dense,IN1,1,2965380,Relaxing Simulator,0.03252247488101534,1
+hybrid_dense,IN1,2,4538860,COZY MOVING DAY,0.031054405392392875,1
+hybrid_dense,IN1,3,4244170,Cozy Home,0.03055037313432836,1
+hybrid_dense,IN1,4,4134110,Cozy Holiday,0.0273972602739726,1
+hybrid_dense,IN1,5,3513000,Comfy Girl,0.02557544757033248,1
+hybrid_dense,IN2,1,1923920,Base Craft: Desolate Survival,0.032266458495966696,1
+hybrid_dense,IN2,2,574180,Rem Survival,0.030309988518943745,1
+hybrid_dense,IN2,3,1621070,DeadPoly,0.02967032967032967,1
+hybrid_dense,IN2,4,1509800,MAK: Survival,0.029051670471052088,1
+hybrid_dense,IN2,5,659120,Survive,0.025488400488400488,1
+hybrid_dense,IN3,1,1918520,Ninja Village,0.031754032258064516,1
+hybrid_dense,IN3,2,73210,Sengoku,0.031754032258064516,1
+hybrid_dense,IN3,3,327950,Sword of the Samurai,0.03047794966520434,1
+hybrid_dense,IN3,4,1074250,Kunoichi,0.029631255487269532,1
+hybrid_dense,IN3,5,1676090,Destroy The Shogun,0.029386529386529386,1
+hybrid_dense,IN4,1,1959390,Fear the Spotlight,0.03252247488101534,1
+hybrid_dense,IN4,2,391720,Layers of Fear (2016),0.031054405392392875,1
+hybrid_dense,IN4,3,932220,IMMURE,0.030117753623188408,1
+hybrid_dense,IN4,4,214490,Alien: Isolation,0.030090497737556562,1
+hybrid_dense,IN4,5,250620,Among the Sleep - Enhanced Edition,0.029877369007803793,1

@@ -1,0 +1,1247 @@
+{
+ "source": "data/processed/games_linked.jsonl",
+ "documents": 142127,
+ "coverage": {
+  "genres": 141992,
+  "tags": 81766,
+  "release_date": 142127,
+  "metacritic": 4212,
+  "reviews": 81318,
+  "wikidata": 103380,
+  "wikipedia": 7510
+ },
+ "platforms": {
+  "windows": 142066,
+  "mac": 25800,
+  "linux": 19758
+ },
+ "lengths": {
+  "description": {
+   "count": 142127,
+   "mean": 230.28148768355064,
+   "median": 190.0,
+   "p90": 417.0,
+   "min": 20,
+   "max": 11530
+  },
+  "short_description": {
+   "count": 142127,
+   "mean": 33.995201474737385,
+   "median": 36.0,
+   "p90": 49.0,
+   "min": 0,
+   "max": 77
+  },
+  "wikipedia_lead": {
+   "count": 7510,
+   "mean": 119.62942743009322,
+   "median": 85.0,
+   "p90": 248.0,
+   "min": 9,
+   "max": 6823
+  },
+  "wikipedia_gameplay": {
+   "count": 6343,
+   "mean": 300.4499448210626,
+   "median": 194.0,
+   "p90": 635.8000000000002,
+   "min": 6,
+   "max": 4632
+  },
+  "wikipedia_development": {
+   "count": 5468,
+   "mean": 425.0087783467447,
+   "median": 203.0,
+   "p90": 1059.3000000000002,
+   "min": 5,
+   "max": 7888
+  },
+  "wikipedia_reception": {
+   "count": 6540,
+   "mean": 252.27782874617736,
+   "median": 136.0,
+   "p90": 614.1000000000004,
+   "min": 6,
+   "max": 4118
+  },
+  "wikipedia_other": {
+   "count": 1987,
+   "mean": 324.63865123301457,
+   "median": 128.0,
+   "p90": 753.2000000000003,
+   "min": 2,
+   "max": 9205
+  },
+  "wikipedia_total": {
+   "count": 7510,
+   "mean": 1243.1691078561917,
+   "median": 741.5,
+   "p90": 2938.300000000001,
+   "min": 13,
+   "max": 15915
+  },
+  "wikipedia_plot": {
+   "count": 3795,
+   "mean": 504.11778656126484,
+   "median": 363.0,
+   "p90": 1096.0,
+   "min": 10,
+   "max": 6832
+  }
+ },
+ "tags_per_game": {
+  "count": 142127,
+  "mean": 8.15939265586412,
+  "median": 5.0,
+  "p90": 20.0,
+  "min": 0,
+  "max": 21
+ },
+ "reviews": {
+  "count": 142127,
+  "mean": 1008.5906055851457,
+  "median": 3.0,
+  "p90": 262.0,
+  "min": 0,
+  "max": 8815087
+ },
+ "games_with_100_reviews": 22127,
+ "years": {
+  "min": 1997,
+  "max": 2026,
+  "median": 2023,
+  "counts": {
+   "1997": 2,
+   "1998": 1,
+   "1999": 2,
+   "2000": 2,
+   "2001": 4,
+   "2002": 1,
+   "2003": 3,
+   "2004": 5,
+   "2005": 7,
+   "2006": 63,
+   "2007": 85,
+   "2008": 153,
+   "2009": 305,
+   "2010": 243,
+   "2011": 251,
+   "2012": 318,
+   "2013": 463,
+   "2014": 1513,
+   "2015": 2496,
+   "2016": 4107,
+   "2017": 5866,
+   "2018": 7299,
+   "2019": 7012,
+   "2020": 8475,
+   "2021": 10061,
+   "2022": 10982,
+   "2023": 12844,
+   "2024": 17506,
+   "2025": 21038,
+   "2026": 31020
+  }
+ },
+ "genres": {
+  "Indie": 101290,
+  "Casual": 64009,
+  "Action": 55455,
+  "Adventure": 53096,
+  "Simulation": 32084,
+  "Strategy": 29304,
+  "RPG": 24796,
+  "Early Access": 15293,
+  "Free To Play": 14900,
+  "Sports": 5780,
+  "Racing": 4702,
+  "Massively Multiplayer": 2832,
+  "Utilities": 1126,
+  "Design & Illustration": 596,
+  "Animation & Modeling": 497,
+  "Education": 459,
+  "Violent": 406,
+  "Video Production": 341,
+  "Game Development": 326,
+  "Gore": 252,
+  "Audio Production": 230,
+  "Software Training": 223,
+  "Photo Editing": 187,
+  "Web Publishing": 111,
+  "Nudity": 91,
+  "Sexual Content": 85,
+  "Accounting": 31,
+  "Movie": 2,
+  "Documentary": 1,
+  "Episodic": 1,
+  "Short": 1,
+  "Tutorial": 1,
+  "360 Video": 1
+ },
+ "top_tags": {
+  "Singleplayer": 49405,
+  "Indie": 47669,
+  "Action": 36426,
+  "Casual": 35849,
+  "Adventure": 34357,
+  "2D": 26206,
+  "3D": 17853,
+  "Simulation": 17568,
+  "Strategy": 17465,
+  "Atmospheric": 16129,
+  "Puzzle": 16086,
+  "RPG": 15014,
+  "Colorful": 14123,
+  "Pixel Graphics": 13679,
+  "Exploration": 13055,
+  "Story Rich": 12853,
+  "Cute": 12310,
+  "First-Person": 12180,
+  "Arcade": 11443,
+  "Fantasy": 11309,
+  "Early Access": 10069,
+  "Multiplayer": 10062,
+  "Funny": 9735,
+  "Horror": 9540,
+  "Action-Adventure": 9489,
+  "Retro": 9175,
+  "Shooter": 9100,
+  "Relaxing": 9029,
+  "Family Friendly": 8863,
+  "Platformer": 8750
+ },
+ "distinct_tags": 475,
+ "vocabulary": {
+  "description_tokens": 17581256,
+  "wikipedia_tokens": 4983027,
+  "unique_terms": 319313,
+  "hapax_share": 0.4860027621800553
+ },
+ "top_terms_description": [
+  [
+   "game",
+   262862
+  ],
+  [
+   "new",
+   96008
+  ],
+  [
+   "world",
+   94935
+  ],
+  [
+   "play",
+   80158
+  ],
+  [
+   "time",
+   71454
+  ],
+  [
+   "features",
+   68734
+  ],
+  [
+   "different",
+   66078
+  ],
+  [
+   "unique",
+   61614
+  ],
+  [
+   "players",
+   58456
+  ],
+  [
+   "story",
+   56376
+  ],
+  [
+   "experience",
+   56268
+  ],
+  [
+   "use",
+   53898
+  ],
+  [
+   "make",
+   51000
+  ],
+  [
+   "way",
+   49483
+  ],
+  [
+   "enemies",
+   48656
+  ],
+  [
+   "levels",
+   46777
+  ],
+  [
+   "mode",
+   45526
+  ],
+  [
+   "gameplay",
+   43765
+  ],
+  [
+   "like",
+   41153
+  ],
+  [
+   "level",
+   41105
+  ],
+  [
+   "explore",
+   40799
+  ],
+  [
+   "just",
+   40496
+  ],
+  [
+   "player",
+   39253
+  ],
+  [
+   "build",
+   38791
+  ],
+  [
+   "characters",
+   34495
+  ],
+  [
+   "adventure",
+   33176
+  ],
+  [
+   "weapons",
+   33040
+  ],
+  [
+   "unlock",
+   33023
+  ],
+  [
+   "fight",
+   32705
+  ],
+  [
+   "life",
+   32682
+  ]
+ ],
+ "top_terms_wikipedia": [
+  [
+   "game",
+   132901
+  ],
+  [
+   "player",
+   37594
+  ],
+  [
+   "released",
+   34577
+  ],
+  [
+   "players",
+   27776
+  ],
+  [
+   "games",
+   25580
+  ],
+  [
+   "new",
+   22106
+  ],
+  [
+   "game's",
+   19605
+  ],
+  [
+   "version",
+   19483
+  ],
+  [
+   "series",
+   16981
+  ],
+  [
+   "playstation",
+   15800
+  ],
+  [
+   "time",
+   14796
+  ],
+  [
+   "release",
+   14691
+  ],
+  [
+   "world",
+   13943
+  ],
+  [
+   "characters",
+   13322
+  ],
+  [
+   "gameplay",
+   13232
+  ],
+  [
+   "xbox",
+   13014
+  ],
+  [
+   "team",
+   12557
+  ],
+  [
+   "story",
+   12531
+  ],
+  [
+   "character",
+   12496
+  ],
+  [
+   "developed",
+   12449
+  ],
+  [
+   "received",
+   12273
+  ],
+  [
+   "video",
+   11550
+  ],
+  [
+   "windows",
+   10779
+  ],
+  [
+   "development",
+   10388
+  ],
+  [
+   "original",
+   9503
+  ],
+  [
+   "reviews",
+   9323
+  ],
+  [
+   "announced",
+   9215
+  ],
+  [
+   "features",
+   9202
+  ],
+  [
+   "later",
+   9000
+  ],
+  [
+   "mode",
+   8959
+  ]
+ ],
+ "genre_keywords": {
+  "Indie": [
+   "game",
+   "horror",
+   "platformer",
+   "levels",
+   "indie",
+   "soundtrack",
+   "survive",
+   "level"
+  ],
+  "Casual": [
+   "puzzle",
+   "relaxing",
+   "casual",
+   "fun",
+   "achievements",
+   "game",
+   "enjoy",
+   "cozy"
+  ],
+  "Action": [
+   "enemies",
+   "weapons",
+   "action",
+   "fight",
+   "shooter",
+   "weapon",
+   "bosses",
+   "combat"
+  ],
+  "Adventure": [
+   "adventure",
+   "explore",
+   "story",
+   "world",
+   "secrets",
+   "puzzles",
+   "mysterious",
+   "solve"
+  ],
+  "Simulation": [
+   "simulation",
+   "simulator",
+   "manage",
+   "build",
+   "management",
+   "realistic",
+   "money",
+   "customers"
+  ],
+  "Strategy": [
+   "strategy",
+   "build",
+   "strategic",
+   "tactical",
+   "units",
+   "resources",
+   "defense",
+   "turn-based"
+  ],
+  "RPG": [
+   "rpg",
+   "combat",
+   "world",
+   "monsters",
+   "character",
+   "turn-based",
+   "dungeons",
+   "battle"
+  ],
+  "Sports": [
+   "ball",
+   "sports",
+   "racing",
+   "football",
+   "teams",
+   "league",
+   "compete",
+   "career"
+  ]
+ },
+ "genre_lengths": {
+  "Indie": {
+   "count": 101290,
+   "mean": 227.00650607167537,
+   "median": 188.0,
+   "p90": 411.0,
+   "min": 20,
+   "max": 8402
+  },
+  "Casual": {
+   "count": 64009,
+   "mean": 212.5114749488353,
+   "median": 175.0,
+   "p90": 387.0,
+   "min": 20,
+   "max": 8402
+  },
+  "Action": {
+   "count": 55455,
+   "mean": 227.9131187449283,
+   "median": 191.0,
+   "p90": 406.0,
+   "min": 20,
+   "max": 11530
+  },
+  "Adventure": {
+   "count": 53096,
+   "mean": 233.8653759228567,
+   "median": 197.0,
+   "p90": 413.0,
+   "min": 20,
+   "max": 5949
+  },
+  "Simulation": {
+   "count": 32084,
+   "mean": 258.0834372272784,
+   "median": 211.0,
+   "p90": 473.0,
+   "min": 20,
+   "max": 11530
+  },
+  "Strategy": {
+   "count": 29304,
+   "mean": 267.73341523341526,
+   "median": 220.0,
+   "p90": 482.0,
+   "min": 20,
+   "max": 6268
+  },
+  "RPG": {
+   "count": 24796,
+   "mean": 275.915349249879,
+   "median": 230.0,
+   "p90": 490.5,
+   "min": 21,
+   "max": 5949
+  },
+  "Sports": {
+   "count": 5780,
+   "mean": 238.02387543252595,
+   "median": 189.0,
+   "p90": 450.10000000000036,
+   "min": 20,
+   "max": 2336
+  }
+ },
+ "ner": {
+  "sample_sizes": {
+   "steam": 1000,
+   "wikipedia": 1000
+  },
+  "documents_with_label": {
+   "steam": {
+    "ORG": 632,
+    "PERSON": 622,
+    "NORP": 190,
+    "GPE": 262,
+    "WORK_OF_ART": 149,
+    "LOC": 107,
+    "EVENT": 37
+   },
+   "wikipedia": {
+    "GPE": 628,
+    "ORG": 945,
+    "PERSON": 880,
+    "EVENT": 209,
+    "WORK_OF_ART": 400,
+    "LOC": 325,
+    "NORP": 475
+   }
+  },
+  "top_entities": {
+   "PERSON": [
+    [
+     "Sam",
+     46
+    ],
+    [
+     "Ethan",
+     26
+    ],
+    [
+     "Sega",
+     26
+    ],
+    [
+     "Abe",
+     24
+    ],
+    [
+     "Marty",
+     23
+    ],
+    [
+     "Charles",
+     22
+    ],
+    [
+     "Eddie",
+     22
+    ],
+    [
+     "Simon",
+     21
+    ]
+   ],
+   "ORG": [
+    [
+     "Nintendo",
+     37
+    ],
+    [
+     "MS-DOS",
+     27
+    ],
+    [
+     "Odin",
+     24
+    ],
+    [
+     "Cosmo",
+     21
+    ],
+    [
+     "Capcom",
+     20
+    ],
+    [
+     "Baldur",
+     20
+    ],
+    [
+     "Rufus",
+     20
+    ],
+    [
+     "Aladdin",
+     19
+    ]
+   ],
+   "GPE": [
+    [
+     "Japan",
+     155
+    ],
+    [
+     "United States",
+     33
+    ],
+    [
+     "Russia",
+     30
+    ],
+    [
+     "France",
+     29
+    ],
+    [
+     "Egypt",
+     24
+    ],
+    [
+     "Ubisoft",
+     24
+    ],
+    [
+     "London",
+     23
+    ],
+    [
+     "Giulia",
+     23
+    ]
+   ],
+   "NORP": [
+    [
+     "Japanese",
+     105
+    ],
+    [
+     "American",
+     59
+    ],
+    [
+     "German",
+     51
+    ],
+    [
+     "Chinese",
+     48
+    ],
+    [
+     "Russian",
+     48
+    ],
+    [
+     "British",
+     29
+    ],
+    [
+     "French",
+     28
+    ],
+    [
+     "Italian",
+     26
+    ]
+   ],
+   "LOC": [
+    [
+     "Earth",
+     131
+    ],
+    [
+     "Europe",
+     76
+    ],
+    [
+     "North America",
+     69
+    ],
+    [
+     "Mars",
+     23
+    ],
+    [
+     "Monkey Island",
+     15
+    ],
+    [
+     "Caribbean",
+     11
+    ],
+    [
+     "Asia",
+     7
+    ],
+    [
+     "West",
+     7
+    ]
+   ],
+   "EVENT": [
+    [
+     "World War II",
+     36
+    ],
+    [
+     "Total War",
+     24
+    ],
+    [
+     "Cold War",
+     12
+    ],
+    [
+     "Independent Games Festival",
+     7
+    ],
+    [
+     "Great War",
+     6
+    ],
+    [
+     "Big Fish Games",
+     5
+    ],
+    [
+     "Humble Games",
+     5
+    ],
+    [
+     "World War III",
+     5
+    ]
+   ],
+   "WORK_OF_ART": [
+    [
+     "Love",
+     8
+    ],
+    [
+     "Legend of Heroes",
+     7
+    ],
+    [
+     "Far Cry 5",
+     7
+    ],
+    [
+     "Cats Life Jigsaw Puzzles",
+     6
+    ],
+    [
+     "Mystery Case Files",
+     6
+    ],
+    [
+     "Shadows",
+     6
+    ],
+    [
+     "Behind the Beyond",
+     5
+    ],
+    [
+     "PvP",
+     5
+    ]
+   ]
+  }
+ },
+ "wikidata_fields": {
+  "genres": 86035,
+  "game_modes": 99010,
+  "platforms": 103355,
+  "developers": 16052,
+  "publishers": 19387,
+  "engines": 7312,
+  "country_of_origin": 10484,
+  "series": 3069,
+  "narrative_locations": 1284,
+  "characters": 624,
+  "main_subjects": 279
+ },
+ "wikidata_top_values": {
+  "genres": [
+   [
+    "casual game",
+    33730
+   ],
+   [
+    "action game",
+    32064
+   ],
+   [
+    "adventure video game",
+    30904
+   ],
+   [
+    "simulation video game",
+    16487
+   ],
+   [
+    "strategy video game",
+    15402
+   ]
+  ],
+  "game_modes": [
+   [
+    "single-player video game",
+    95084
+   ],
+   [
+    "multiplayer video game",
+    15904
+   ],
+   [
+    "co-op mode",
+    9298
+   ],
+   [
+    "player versus player",
+    4287
+   ],
+   [
+    "shared/splitscreen multiplayer",
+    2303
+   ]
+  ],
+  "platforms": [
+   [
+    "Microsoft Windows",
+    103332
+   ],
+   [
+    "macOS",
+    20457
+   ],
+   [
+    "Linux",
+    15248
+   ],
+   [
+    "Xbox Series X and Series S",
+    3032
+   ],
+   [
+    "Android",
+    1574
+   ]
+  ],
+  "developers": [
+   [
+    "Choice of Games",
+    168
+   ],
+   [
+    "EroticGamesClub",
+    161
+   ],
+   [
+    "Boogygames Studios",
+    146
+   ],
+   [
+    "Creobit",
+    140
+   ],
+   [
+    "Laush Studio",
+    122
+   ]
+  ],
+  "publishers": [
+   [
+    "Big Fish Games",
+    505
+   ],
+   [
+    "8floor",
+    311
+   ],
+   [
+    "Choice of Games",
+    170
+   ],
+   [
+    "Laush Studio",
+    168
+   ],
+   [
+    "Sekai Project",
+    167
+   ]
+  ],
+  "engines": [
+   [
+    "Godot",
+    3043
+   ],
+   [
+    "Unreal Engine 4",
+    1177
+   ],
+   [
+    "GameMaker",
+    646
+   ],
+   [
+    "Unreal Engine 3",
+    212
+   ],
+   [
+    "Ren'Py",
+    204
+   ]
+  ],
+  "country_of_origin": [
+   [
+    "United States",
+    2517
+   ],
+   [
+    "Japan",
+    1650
+   ],
+   [
+    "United Kingdom",
+    833
+   ],
+   [
+    "France",
+    581
+   ],
+   [
+    "Canada",
+    521
+   ]
+  ],
+  "series": [
+   [
+    "1001 Jigsaw",
+    40
+   ],
+   [
+    "Trivia Vault",
+    37
+   ],
+   [
+    "Nancy Drew",
+    34
+   ],
+   [
+    "Serious Sam",
+    20
+   ],
+   [
+    "Mystery Case Files",
+    20
+   ]
+  ],
+  "narrative_locations": [
+   [
+    "United States",
+    159
+   ],
+   [
+    "Japan",
+    59
+   ],
+   [
+    "France",
+    56
+   ],
+   [
+    "New York City",
+    51
+   ],
+   [
+    "Russia",
+    46
+   ]
+  ],
+  "characters": [
+   [
+    "Serious Sam",
+    18
+   ],
+   [
+    "Lara Croft",
+    14
+   ],
+   [
+    "Batman",
+    11
+   ],
+   [
+    "Gordon Freeman",
+    9
+   ],
+   [
+    "Adol Christin",
+    9
+   ]
+  ],
+  "main_subjects": [
+   [
+    "World War II",
+    46
+   ],
+   [
+    "female dominance",
+    19
+   ],
+   [
+    "World War I",
+    8
+   ],
+   [
+    "cyberpunk",
+    7
+   ],
+   [
+    "zombie",
+    7
+   ]
+  ]
+ },
+ "example_document": {
+  "appid": "271590",
+  "name": "Grand Theft Auto V Legacy",
+  "release_date": "2015-04-13",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "tags": [
+   "Open World",
+   "Action",
+   "Multiplayer",
+   "Crime",
+   "Automobile Sim",
+   "Third Person"
+  ],
+  "total_reviews": 1990556,
+  "positive_ratio": 0.8741,
+  "description": "When a young street hustler, a retired bank robber and a terrifying psychopath find themselves entangled with some of the most frightening and deranged elements of the criminal underworld, the U.S. government and the entertainment industry, they must pull off a series of dangerous heists to survive in a ruthless city in which they can trust nobody, least of all each other. Grand Theft Auto V for PC offers players the option to explore the award-winning world of Los Santos and Blaine County in resolutions of up to 4k and beyond, as well as the chance to experience the game running at 60 frames per second. The game offers players a huge range of PC-specific customization options, including over 25 separate configurable settings for texture quality, shaders, tessellation, anti-aliasing and more, as well as support and extensive customization for mouse and keyboard controls. Additional options include a population density slider to control car and pedestrian traffic, as well as dual and triple monitor support, 3D compatibility, and plug-and-play controller support. Grand Theft Auto V for PC also includes Grand Theft Auto Online, with support for 30 players and two spectators. Grand Theft Auto Online for PC will include all existing gameplay upgrades and Rockstar-created content released since the launch of Grand Theft Auto Online, including Heists and Adversary modes. The PC version of Grand Theft Auto V and Grand Theft Auto Online features First Person Mode, giving players the chance to explore the incredibly detailed world of Los Santos and Blaine County in an entirely new way. Grand Theft Auto V for PC also brings the debut of the Rockstar Editor, a powerful suite of creative tools to quickly and easily capture, edit and share game footage from within Grand Theft Auto V and Grand Theft Auto Online. The Rockstar Editor’s Director Mode allows players the ability to stage their own scenes using prominent story characters, pedestrians, and even animals to bring their vision to life. Along with advanced camera manipulation and editing effects including fast and slow motion, and an array of camera filters, players can add their own music using songs from GTAV radio stations, or dynamically control the intensity of the game’s score. Completed videos can be uploaded directly from the Rockstar Editor to YouTube and the Rockstar Games Social Club for easy sharing. Soundtrack artists The Alchemist and Oh No return as hosts of the new radio station, The Lab FM. The station features new and exclusive music from the production duo based on and inspired by the game’s original soundtrack. Collaborating guest artists include Earl Sweatshirt, Freddie Gibbs, Little Dragon, Killer Mike, Sam Herring from Future Islands, and more. Players can also discover Los Santos and Blaine County while enjoying their own music through Self Radio, a new radio station that will host player-created custom soundtracks.",
+  "wikidata": {
+   "qid": "Q17452",
+   "game_modes": [
+    "single-player video game",
+    "player versus player",
+    "co-op mode",
+    "multiplayer video game"
+   ],
+   "series": [
+    "Grand Theft Auto"
+   ],
+   "narrative_locations": [],
+   "characters": [
+    "Johnny Klebitz",
+    "Michael De Santa",
+    "Franklin Clinton",
+    "Trevor Philips",
+    "Karen Daniels"
+   ]
+  },
+  "wikipedia": {
+   "title": "Grand Theft Auto V",
+   "gameplay": "Grand Theft Auto V is an action-adventure game played from either a third-person or first-person perspective. Players complete missions—linear scenarios with set objectives—to progress through the story. Outside of the missions, players may freely roam the open world. Composed of the San Andreas open countryside area, and its fictional Blaine County and city of Los Santos, the world is much larger in area than earlier entries in the series. It may be fully explored after the opening prologue without restriction, although story progress unlocks more gameplay content.\nPlayers use melee attacks, firearms and explosives to fight enemies, and may run, jump, swim or use vehicles to navigate the world. To accommodate the map's size, the game introduces vehicle types absent in its predecessor Grand Theft Auto IV, such as fixed-wing aircraft. In combat, auto-aim and a cover system may be used to assist against enemies. Should players take damage, their health meter will gradually regenerate to its halfway point. Players respawn at hospitals when their health depletes. If players commit crimes, law enforcement may respond as indicated by a \"wanted\" meter in the heads-up display (HUD). Stars displayed on the meter indicate the current wanted level (for example, at the maximum five-star level, police helicopters and SWAT teams swarm to lethally dispatch players). Officers will search for players who leave the wanted vicinity. The meter enters a cool-down mode and eventually recedes when players are hidden from the officers' line of sight that displays on the mini-map for a period of time.\nIn the single-player mode, players control three characters: Michael De Santa, Trevor Philips and Franklin Clinton—criminals whose stories interconnect as they complete missions. Some missions are completed with only one character while others feature two or all three. Outside the missions, players may switch between characters at will by a directional compass on the HUD, although this feature is restricted at certain points during the story. During missions, characters may automatically switch to complete specific objectives. A character's compass avatar will flash red if he is in danger and needs help, and flash white if he has a strategic advantage. Though players complete missions with the protagonists, the more difficult heist missions require aid from AI-controlled accomplices with unique skill sets like computer hacking and driving. If an accomplice survives a successful heist, they take a cut from the cash reward and may be available for later missions with improvements to their unique skills. Some heists afford multiple strategies; in a holdup mission, players may either stealthily subdue civilians with an incapacitating agent or conspicuously storm the venue with guns drawn.\nEach character has a set of eight skills that represent their ability in specific areas such as shooting and driving. Though skills improve through play, each character has a skill with expertise by default (e.g. Trevor's flying skill). The eighth \"special\" skill determines proficiency in an ability that is unique to each respective character. Michael enters bullet time in combat, Franklin slows down time while driving, and Trevor deals twice as much damage to enemies while taking half as much in combat. A meter on each character's HUD depletes when an ability is being used and regenerates when players perform skilful actions (for example, drifting in vehicles as Franklin or performing headshots as Michael).\nWhile free-roaming the game world, players may engage in context-specific activities such as scuba diving and BASE jumping, and visit businesses such as cinemas and strip clubs. Each character has a smartphone for contacting friends, starting activities, and accessing an in-game Internet. The Internet lets players trade in stocks via a stock market. Players may purchase properties such as garages and businesses, upgrade the weapons and vehicles in each character's arsenal, and customise their appearance by purchasing outfits, haircuts and tattoos.",
+   "plot": "In 2004, criminals Michael Townley (Ned Luke), Trevor Philips (Steven Ogg), and Brad Snider (Ryan Woodle) partake in a failed robbery in Ludendorff, North Yankton, resulting in Michael being presumed dead. Nine years later, Michael lives with his family in Los Santos under the alias Michael De Santa, having made a secret agreement with Federal Investigation Bureau (FIB) agent Dave Norton (Julian Gamble) to stay hidden. Across town, gangbanger Franklin Clinton (Shawn Fonteno) works for a corrupt car salesman and meets Michael while attempting to fraudulently repossess his son Jimmy De Santa's (Danny Tamberelli) car; Franklin later helps Michael rescue Jimmy from their stolen yacht and subsequently befriends them. When Michael finds his wife having an affair with her tennis coach, he and Franklin chase the coach to a mansion, which Michael damages in anger. The owner, drug lord Martin Madrazo (Alfredo Huereca), demands monetary compensation, so Michael returns to a life of crime to obtain the funds, enlisting Franklin as an accomplice. With the help of Michael's old friend Lester Crest (Jay Klaitz), a disabled hacker, they rob a jewellery store to pay off the debt.\nMeanwhile, Trevor, who lives in rural Blaine County, hears of the heist and recognises Michael's work; Trevor had believed the FIB killed Michael in the Ludendorff heist. They reunite, forcing Michael to reluctantly accept Trevor back into his life. As time goes on, the protagonists' lives spiral out of control. Michael's criminal behaviour prompts his family to leave him. When he later becomes a movie producer, he comes into conflict with Devin Weston (Jonathan Walker), a billionaire venture capitalist and corporate raider, who attempts to shut down the studio. Michael thwarts Devin's efforts and inadvertently causes his lawyer's death, to which Devin vows revenge. Meanwhile, Franklin saves his friend Lamar Davis (Slink Johnson) from rival gangbanger Harold \"Stretch\" Joseph (Hassan Johnson), who sets up and attempts to kill him multiple times.\nConcurrently, Trevor tries to consolidate control over various black markets in Blaine County, waging war against the Lost outlaw motorcycle club, Latino street gangs, rival meth dealers, the private military company Merryweather, and triad kingpin Wei Cheng (George Cheung). Having broken their agreement, Michael is coerced by Dave and his boss, Steve Haines (Robert Bogue), to perform a series of operations with Franklin and Trevor to undermine the International Affairs Agency (IAA). Under Steve's direction and with Lester's help, they attack an armored car carrying funds for the IAA and steal an experimental nerve agent from an IAA-controlled lab. As Steve comes under increasing scrutiny, he forces Michael and Franklin to break into the FIB building and erase evidence against him from the servers. Michael takes the opportunity to wipe data of his own activities, destroying Steve's leverage over him.\nMichael, Trevor, Franklin, and Lester start planning their final heist: raiding the Union Depository's gold bullion reserve. Trevor, however, discovers that Brad was not imprisoned as he was led to believe, but killed in the Ludendorff heist and buried in Michael's grave. Deducing Michael had conspired to have him killed, Trevor feels betrayed and leaves Michael for dead during a shootout with Cheng's henchmen. Although Franklin rescues Michael, Trevor's anger causes friction within the group and threatens to derail their plans. Meanwhile, Steve attempts to arrest Michael, but they and Dave become caught in a Mexican standoff between the FIB, the IAA, and Merryweather. Steve escapes while Michael and Dave are saved by Trevor, who has decided to collaborate with Michael on the Union Depository heist and then part ways.\nMichael makes amends with his family, and the heist is successful. Around the same time, Franklin is approached by Steve and Dave, who consider Trevor a liability, and Devin, still seeking vengeance on Michael. Franklin is left with three options: kill Trevor, kill Michael, or attempt to save both in a suicide mission. Should Franklin choose to kill either Michael or Trevor, his relationship with the man he spares ceases. Otherwise, the trio, aided by Lamar and Lester, withstand an onslaught from the FIB and Merryweather before killing Cheng, Stretch, Steve, and Devin. Michael and Trevor reconcile, and the three protagonists cease working together but remain friends.",
+   "reception": "Grand Theft Auto V received \"universal acclaim\" from critics, according to review aggregator Metacritic, based on 50 reviews for the PlayStation 3 version and 58 reviews for the Xbox 360 version. The game is Metacritic's fifth-highest rated, tied with several others. Reviewers liked the multiple lead character formula, heist mission design and presentation, but some did not agree on the quality of the story and characters. IGN called Grand Theft Auto V \"one of the very best video games ever made\", and Play considered it \"generation-defining\" and \"exceptional\". Edge wrote that it is a \"remarkable achievement\" in open-world design and storytelling, while The Daily Telegraph declared it a \"colossal feat of technical engineering\". It became the second-ever western-developed game to be awarded a perfect score from the Japanese video game magazine Famitsu, after The Elder Scrolls V: Skyrim.\nCNET felt that the game encouraged players to engage with all three characters. Edge found that switching players helped avoid long travel times to mission start points. Because of the switching mechanic, Game Informer noted that players are kept \"in the thick of the action\" during shootouts. Eurogamer wrote that switching added a tactical element to shootouts as characters set up in strategic outposts would cause fewer \"shooting gallery\" situations than previous instalments. IGN felt the switching feature gave players more choice in their approach and made missions less predictable.\nGiant Bomb considered the heist missions a welcome deviation from series typical mission structure. Eurogamer likened them to \"blockbuster set-pieces\", and GameSpot cited the 1995 film Heat as a stylistic influence on their design. Joystiq felt creativity and methodical approaches were encouraged. Polygon likened rapid character switching during heist missions to \"film editing, with the player serving as editor, switching rapidly to the most interesting perspective for any moment\". Computer and Video Games felt that overall mission design was more diverse than and lacked the escort errands of its predecessors.\nEdge praised the game's graphical fidelity and absence of load screens. Play complimented the draw distances and weather and lighting systems. In Eurogamers view, the lighting system was the game's most significant advancement. Official Xbox Magazine (OXM thought that the game was \"probably the Xbox 360's greatest technical achievement\", and was surprised that the open world could render on the console. Reviewers lauded the open-world design and its streamlining of Los Angeles's geography into a well-designed city space. GameTrailers considered the Los Angeles emulation authentic and the open world \"full of voice and personality\". IGN and PlayStation Official Magazine (OPM made favourable comparisons between Los Santos and Grand Theft Auto IV Liberty City. OXM felt Los Santos surpassed the \"grey and gritty\" Liberty City. Reviewers praised the world's satire of contemporary American culture, while OPM opined that \"the scathing social commentary is, of course, present and correct\".\nDestructoid called the sound design \"impeccable\" and praised the actors' performances, original soundtrack and licensed music use. IGN and Giant Bomb commended the music selection and felt that the original score enhanced dramatic tension during missions. GameSpot wrote that the score \"lends missions more cinematic flavour\". Edge said that the licensed music enhanced the city's \"already remarkable sense of space\" and that the original score improved the atmosphere of the gameplay. They summarised the game as \"a compendium of everything Rockstar has learnt about the power of game music in the past decade\".\nMany reviewers found the land-based vehicles more responsive and easier to control than in previous games. Game Informer explained that \"cars have a proper sense of weight, while retaining the agility necessary for navigating through traffic at high speeds\". In addition to the vehicle handling, most reviewers noted the shooting mechanics were tighter than they had been in previous games, but Destructoid felt that in spite of the improvements, auto-aim was \"twitchy and unreliable\" and cover mechanics \"still come off as dated and unwieldy\". Some reviewers felt the game solved a persistent problem by adding mid-mission checkpoints.\nThe story and characters—particularly Trevor—polarised reviewers. Some found the narrative inferior to previous Rockstar games and cited Grand Theft Auto IV and Red Dead Redemption plot strengths. Others thought the protagonists' contrasting personalities tightened the narrative's pacing. GamesRadar thought the game negated the story inconsistencies and muddled morality of previous series entries. Trevor was considered a particularly \"horrible, terrifying, psychotic human being—and a terrific character\" by GameSpot. Eurogamer found Trevor \"shallow and unconvincing\", and that his eccentricities hurt the narrative and overshadowed Michael and Franklin's character development. Joystiq faulted the protagonists' perceived lack of likability, as the conflict between Michael and Trevor grew into a \"seemingly endless cycle\". The Escapist had difficulty connecting with the characters' emotions since they acted out of greed with no sense of morality and thus gave players little reason to support them.\nGrand Theft Auto V re-release similarly received critical acclaim. It is the highest-rated PlayStation 4 and Xbox One game on Metacritic alongside Rockstar's Red Dead Redemption 2, as well as the second-highest rated PC game alongside several others.\nGame Informer considered the addition of first-person \"another significant breakthrough for the series\" in the vein of Grand Theft Auto III shift to third-person from Grand Theft Auto bird's-eye view. GameSpot found that playing in first-person heightened the impact of Grand Theft Auto V violence, which made him reflect on morality and character motivation more than before. VideoGamer.com opined that players feel like inhabitants of the world, rather than \"guns attached to a floating camera\". The first-person view, in IGNs opinion, aided immersion and created a \"surprisingly different experience\". VideoGamer.com praised the \"finer details\" in first-person animations like camera lean when players take corners on motorcycles, or the navigational instruments in plane cockpits. Reviewers found playing the game more difficult in first-person, but Game Informer preferred the challenge.\nGameSpot thought the improved graphics and spatial anti-aliasing made the open world \"even more spectacular\". They said that in first-person \"everything looks bigger and more imposing\". IGN favoured the PlayStation 4 version's graphics over the Xbox One but thought both consoles rendered the game well and maintained mostly consistent frame rates. They praised the increased frame rate and graphics options offered in the PC version. VideoGamer.com called the console version's frame rate so consistent it was \"scarcely believable\", although GameSpot cited occasional frame rate dips. They opined that the PC version let players \"witness the full extent of Rockstar's admirable handiwork\", but noted that it \"retains evidence of its last-gen roots ... with simple geometry\". VideoGamer.com praised the Rockstar Editor's accessibility on PC but criticised some of its limitations and camera angle restrictions. IGN appreciated the PC version's customisable controls, and GameSpot felt that constant switching between the mouse and keyboard and a gamepad was necessary for \"the best experience\". PC Gamer called the game \"the most beautiful, expansive and generous\" of the series.\nOn the game's multiplayer, IGN reported low player counts in matches, long wait times in lobbies, server disconnection and occasional crashes. \"Because of that,\" they wrote, \"I can't strongly recommend ... the multiplayer experience alone\". VideoGamer.com found online character progression streamlined by comparison with the original version. According to them, the \"grind of just doing PvP until co-op Jobs arrive with regularity\" was lost, and newcomers would likely find multiplayer enjoyable and balanced. However, they wrote of frequent server disconnection, especially during load screens. GameSpot thought the online mode was fun but \"still suffers from a lack of direction\" for its open-ended and frenetic gameplay. Game Informer reported \"minimal lag or issues in the expanded firefights and races\".\nThe PlayStation 5 and Xbox Series releases received tepid responses from critics, who questioned the value proposition of a new version of the ageing title. While the improved visual fidelity and quicker loading times were singled out for praise, reviewers generally found the core gameplay, storytelling and character models dated. Hardcore Gamer thought the lack of new content made the upgrade difficult to recommend to PlayStation 4 and Xbox One players. GamingBolt was apathetic towards the visual enhancements but praised the increased accessibility for Online newcomers. Jeuxvideo.com thought the release offered the supreme console experience and highlighted the improved graphics and load times. Push Square faulted the antiquated humour but thought the visual and technical enhancements gave the \"sunny sandbox a new lease of life\".\nGrand Theft Auto V received multiple nominations and awards from gaming publications. Before release, it won Most Anticipated Game at the 2012 Spike Video Game Awards. The game was review aggregators Metacritic and GameRankings's highest-rated for the year 2013. The game appeared on several year-end lists of 2013's best games, receiving Game of the Year wins from independent journalist Tom Chick, CNET, Edge, the 31st Golden Joystick Awards, the 5th Annual Inside Gaming Awards, the Spike VGX 2013 Awards, Slant Magazine and Time. It was named the Best Xbox Game by Canada.com, GameSpot, and IGN, and the Best Multiplatform Game by Destructoid. Rockstar Games and Rockstar North won Best Studio and Best Developer from Edge, and the BAFTA Academy Fellowship Award at the 10th British Academy Video Games Awards.\nVarious in-game elements were recognised with awards. Trevor was named Best Character for the Official Xbox Magazine Game of the Year Awards 2013, while Lamar Davis won the Best New Character award from Giant Bomb. The music received awards from Spike VGX, Hardcore Gamer and The Daily Telegraph. Grand Theft Auto Online won Best Multiplayer from GameTrailers, and BAFTA, and Best Xbox 360 Multiplayer from IGN. Online was also nominated for Biggest Disappointment by Game Revolution and Hardcore Gamer. Grand Theft Auto V won Best Technical Achievement in the Telegraph Video Game Awards, and Best Technology at the 14th Annual Game Developers Choice Awards. The graphical and artistic design received awards from IGN, The Daily Telegraph and BAFTA, and a nomination at the Game Developers Choice Awards. The Academy of Interactive Arts & Sciences awarded the game with Outstanding Achievement in Gameplay Engineering, signifying \"the highest level of achievement for engineering artificial intelligence and related elements which contribute to a challenging game\".\nThe game received numerous other awards. It was awarded the title of Most Immersive Game at the Inside Gaming Awards. The general public voted for the game to win the User Choice Award at the PlayStation Awards 2013 and the Community Choice award from Destructoid. The game received the Platinum Award at the PlayStation Awards and was named the Best British Game from BAFTA. At IGN Best of 2013 Awards, it earned multiple wins, including Best Xbox 360 Graphics, Best Xbox 360 Sound, and Best Action Game on Xbox 360, PlayStation 3 and overall.\nWithin 24 hours of its release, Grand Theft Auto V generated more than in worldwide revenue, equating to approximately 11.21million copies sold for Take-Two Interactive. The numbers nearly doubled analysts' expectations for the title. Three days after its release, the game had surpassed one billion dollars in sales, making it the fastest-selling entertainment product in history. Six weeks after its release, Rockstar had shipped nearly 29million copies of the game to retailers, exceeding the lifetime figures of Grand Theft Auto IV. On 7 October 2013, the game became the best-selling digital release on PlayStation Store for PlayStation 3, breaking the previous record set by The Last of Us, though numerical sales figures were not disclosed. It broke seven Guinness World Records on 8 October: best-selling video game in 24 hours, best-selling action-adventure video game in 24 hours, highest-grossing video game in 24 hours, fastest entertainment property to gross , fastest video game to gross , highest revenue generated by an entertainment product in 24 hours, and most viewed trailer for an action-adventure video game.\nA digital version was released on 18 October for the Xbox 360, which went on to become the highest-grossing day-one and week-one release on Xbox Live. By May 2014, the game had generated nearly in revenue. As of August 2014, the game had sold-in over 34million units to retailers for the PlayStation 3 and Xbox 360. By December 2014, the game had shipped 45million copies, including 10million copies of the re-released version. By April 2018, MarketWatch reported the game had generated about and was the most profitable entertainment product of all time; it had nearly sold around 100 million copies by July 2018, and by July 2021, it had shipped over 150 million copies. More copies were sold in 2020 than any other year since the game's launch in 2013. By late 2023, Barron's reported the game's lifetime revenue figures had increased to , consistently generating over annually with around 22 million monthly active players. It had sold over 200 million units by July 2024. By September 2026, the game had shipped almost 235million copies worldwide across all platforms; and generated over in revenue since its release, with its online multiplayer mode making over daily.\nIn the United Kingdom, the game became the all-time fastest-selling game, selling more than 2.25million copies in five days. This broke the record set by Call of Duty: Black Ops at two million copies over the same period. It broke the day one record by selling 1.57million copies and generating £65million. In two weeks, the game sold more than 2.6million copies and generated £90million, which accounted for 52% of games sold in September 2013. After three weeks on sale, it beat Grand Theft Auto IV lifetime sales in the United Kingdom. In its fourth week, it became the fastest-selling title to break the three million barrier in the UK, thus overtaking Black Ops II lifetime sales. In November 2014, the game became the best-selling game of all time in the UK, overtaking Black Ops. The game was similarly successful in North America: it was the best selling game in September, representing over 50% of software sales, and boosting overall software sales by 52% compared to September 2012.\nCritics agreed that Grand Theft Auto V was among seventh-generation console gaming's best and a great closing title before the eighth generation's emergence. Polygon observed that the game would \"bridge between games' present and the future\", and declared it \"the closure of this generation, and the benchmark for the next\". Kyle Prahl of PlayStation Universe felt that the game \"gives this console generation the send-off it deserves\", and VideoGamer.com considered it \"the ultimate swansong for this console cycle\" that would \"cast a long shadow over the next\". Three days after its release, the game ranked second on IGN's \"Top 25 Xbox 360 Games\" list. They considered that the open world's scale and detail succeeded the majority of other Xbox 360 games. They called the game \"a triumph both for gamers and for the medium itself, and it deserves its runaway success\". In November 2013, Hardcore Gamer placed the game third on their \"Top 100 Games of the Generation\" list. They cited its improved shooting and driving mechanics over its predecessors, and considered the multiple protagonist design \"a welcome change of pace\" that could become an eighth-generation gaming benchmark. In December, The Daily Telegraph listed the game among their \"50 best games of the console generation\". They called it a \"cultural behemoth\" that \"will be Rockstar's lasting legacy\".\nIn January 2014, Computer and Video Games ranked the game fourth on their \"Games of the Generation\" list. They said that for the first time, Rockstar created an \"utterly beautiful\" open world. They found that the game did away with Grand Theft Auto IV repetitive mission design and focused instead on fun gameplay. In May, IGN ranked it eighth on their \"Top 100 Games of a Generation\" list and called it a \"huge, raucous, and wildly ambitious bridge towards the [eighth] generation of console gaming\". The next month, it placed third on IGNs \"Games of a Generation: Your Top 100\" list as voted by the site's readers. In August, Game Informer ranked it third on their \"Top 10 Action Games Of The Generation\" list. They compared the game's quality to that of its predecessor but thought that its ensemble character set-up, varied missions and multiplayer superseded Grand Theft Auto IV placement on the list. They wrote of the story's absurd drama and the open world's vastness, and did not \"regret a single second\" spent playing the game. In November, Edge named it the fifth-best game of its generation and commented that \"no other game studio is even daring to attempt an open world game in its tradition because there is simply no possibility of measuring up to [its] standards.\" In 2015, the publication rated it the second-greatest video game of all time.\nThe game ranked high on several best game lists determined by the public; it featured eighth on Empire \"100 Greatest Video Games Of All Time\" list, and fifth on Good Game \"Top 100 Games\" list, as voted by the magazine and programme's respective audiences. Grand Theft Auto V was the most tweeted game of 2015, despite being released over a year earlier. In 2025, Rolling Stone ranked it the third-best game, citing its \"profound effect\" on the medium. According to Circana senior director Mat Piscatella, the game was the third-most-played game on PlayStation in the United States in both 2024 and 2025.\nA cutscene in which Lamar insults Franklin's \"yee-yee-ass haircut\" and calls him a nigga has become an internet meme. In 2021, the characters' actors Shawn Fonteno and Slink Johnson reenacted the scene in real life. The same year, Rockstar updated Grand Theft Auto Online to include a similar conversation featuring older versions of the characters.\nDevelopment of Grand Theft Auto VI was confirmed by Rockstar in February 2022; the game was formally revealed in December 2023, and released in November 2026.\nThe game was used in a study by Intel Labs where they presented an approach for enhancing its graphics using neural networks. Reports in 2026 indicated that Ukrainian drone operators used a modified version of the game to help simulate navigation and targeting in urban environments during the Russo-Ukrainian war. Its Los Angeles based map was used to simulate the rise of sea level under different climate scenarios."
+  }
+ },
+ "processing": {
+  "raw_games": 154221,
+  "removed_no_description": 8519,
+  "removed_short_description": 1447,
+  "removed_non_english": 1438,
+  "removed_duplicate_description": 690,
+  "unparsed_release_dates": 0,
+  "languages_detected": {
+   "en": 142817,
+   "zh": 787,
+   "ja": 288,
+   "ko": 85,
+   "ru": 47,
+   "es": 36,
+   "fr": 33,
+   "pt": 32,
+   "de": 30,
+   "ar": 11,
+   "ary": 9,
+   "pl": 9,
+   "tr": 8,
+   "yue": 8,
+   "wuu": 8,
+   "it": 6,
+   "cs": 4,
+   "th": 4,
+   "pcm": 3,
+   "ro": 3,
+   "zxx": 3,
+   "uk": 3,
+   "eu": 2,
+   "sk": 2,
+   "no": 2,
+   "gcf": 2,
+   "ig": 2,
+   "he": 2,
+   "el": 2,
+   "se": 1,
+   "af": 1,
+   "ca": 1,
+   "lb": 1,
+   "sn": 1,
+   "nl": 1,
+   "vi": 1
+  },
+  "final_documents": 142127,
+  "min_words": 20,
+  "english_only": true
+ },
+ "linking": {
+  "steam_documents": 142127,
+  "linked_wikidata": 103380,
+  "linked_wikipedia": 7510,
+  "appids_with_multiple_items": 116,
+  "wikipedia_sections": {
+   "lead": 7510,
+   "gameplay": 6343,
+   "plot": 3795,
+   "development": 5468,
+   "reception": 6540,
+   "other": 1987
+  },
+  "steam_words": 32729217,
+  "wikipedia_words": 9336200,
+  "articles_shared_by_several_games": 138
+ }
+}

@@ -1,0 +1,270 @@
+{
+  "IN1": {
+    "query": "relaxing cozy peaceful no combat",
+    "fq": [],
+    "results": [
+      {
+        "id": "2965380",
+        "name": "Relaxing Simulator",
+        "score": 20.398493,
+        "rank": 1
+      },
+      {
+        "id": "3373800",
+        "name": "Relaxing Fields",
+        "score": 17.723465,
+        "rank": 2
+      },
+      {
+        "id": "3157220",
+        "name": "Cozy Desktop: Relaxing Weather and Atmosphere",
+        "score": 17.3538,
+        "rank": 3
+      },
+      {
+        "id": "1156360",
+        "name": "Peaceful Days",
+        "score": 17.105833,
+        "rank": 4
+      },
+      {
+        "id": "2291390",
+        "name": "Peaceful Lands",
+        "score": 16.953527,
+        "rank": 5
+      },
+      {
+        "id": "3476790",
+        "name": "Cozy Aquarium",
+        "score": 15.675227,
+        "rank": 6
+      },
+      {
+        "id": "4538860",
+        "name": "COZY MOVING DAY",
+        "score": 15.490892,
+        "rank": 7
+      },
+      {
+        "id": "4244170",
+        "name": "Cozy Home",
+        "score": 15.47325,
+        "rank": 8
+      },
+      {
+        "id": "1517490",
+        "name": "Peaceful Gunner",
+        "score": 15.261798,
+        "rank": 9
+      },
+      {
+        "id": "3857700",
+        "name": "Peaceful Farm",
+        "score": 15.261798,
+        "rank": 10
+      }
+    ]
+  },
+  "IN2": {
+    "query": "co-op survival crafting base building friends",
+    "fq": [],
+    "results": [
+      {
+        "id": "670260",
+        "name": "Solace Crafting",
+        "score": 27.99876,
+        "rank": 1
+      },
+      {
+        "id": "2226750",
+        "name": "Potion Brew: Co-op",
+        "score": 25.703558,
+        "rank": 2
+      },
+      {
+        "id": "2013170",
+        "name": "friends world",
+        "score": 24.92958,
+        "rank": 3
+      },
+      {
+        "id": "3236110",
+        "name": "Highrisers Couch Co-Op",
+        "score": 24.776676,
+        "rank": 4
+      },
+      {
+        "id": "1923920",
+        "name": "Base Craft: Desolate Survival",
+        "score": 24.193226,
+        "rank": 5
+      },
+      {
+        "id": "4464550",
+        "name": "HOP-CO-OP",
+        "score": 23.589863,
+        "rank": 6
+      },
+      {
+        "id": "1601330",
+        "name": "Survival Machine",
+        "score": 23.433798,
+        "rank": 7
+      },
+      {
+        "id": "225840",
+        "name": "Sven Co-op",
+        "score": 22.732866,
+        "rank": 8
+      },
+      {
+        "id": "366090",
+        "name": "Colony Survival",
+        "score": 22.651907,
+        "rank": 9
+      },
+      {
+        "id": "2159650",
+        "name": "Drift: Space Survival",
+        "score": 22.304575,
+        "rank": 10
+      }
+    ]
+  },
+  "IN3": {
+    "query": "samurai feudal japan shogun ninja",
+    "fq": [],
+    "results": [
+      {
+        "id": "2084000",
+        "name": "Shogun Showdown",
+        "score": 23.609283,
+        "rank": 1
+      },
+      {
+        "id": "34330",
+        "name": "Total War: SHOGUN 2",
+        "score": 23.14756,
+        "rank": 2
+      },
+      {
+        "id": "228960",
+        "name": "Skulls of the Shogun",
+        "score": 23.044718,
+        "rank": 3
+      },
+      {
+        "id": "2733920",
+        "name": "Cat Search in Feudal Japan",
+        "score": 22.865646,
+        "rank": 4
+      },
+      {
+        "id": "1918520",
+        "name": "Ninja Village",
+        "score": 21.793362,
+        "rank": 5
+      },
+      {
+        "id": "372150",
+        "name": "Yasai Ninja",
+        "score": 21.75353,
+        "rank": 6
+      },
+      {
+        "id": "1672350",
+        "name": "First Samurai",
+        "score": 21.504883,
+        "rank": 7
+      },
+      {
+        "id": "418240",
+        "name": "Shadow Tactics: Blades of the Shogun",
+        "score": 21.23782,
+        "rank": 8
+      },
+      {
+        "id": "1505830",
+        "name": "Evil Shogun",
+        "score": 21.037605,
+        "rank": 9
+      },
+      {
+        "id": "2399640",
+        "name": "Samurai Kento",
+        "score": 19.915913,
+        "rank": 10
+      }
+    ]
+  },
+  "IN4": {
+    "query": "psychological horror atmosphere fear",
+    "fq": [
+      "linux:true",
+      "positive_ratio:[0.85 TO *]",
+      "total_reviews:[100 TO *]"
+    ],
+    "results": [
+      {
+        "id": "1959390",
+        "name": "Fear the Spotlight",
+        "score": 14.568771,
+        "rank": 1
+      },
+      {
+        "id": "391720",
+        "name": "Layers of Fear (2016)",
+        "score": 12.482267,
+        "rank": 2
+      },
+      {
+        "id": "214490",
+        "name": "Alien: Isolation",
+        "score": 9.056393,
+        "rank": 3
+      },
+      {
+        "id": "22120",
+        "name": "Penumbra: Black Plague Gold Edition",
+        "score": 8.650744,
+        "rank": 4
+      },
+      {
+        "id": "1405440",
+        "name": "The Horror Of Salazar House",
+        "score": 8.483961,
+        "rank": 5
+      },
+      {
+        "id": "282140",
+        "name": "SOMA",
+        "score": 8.428795,
+        "rank": 6
+      },
+      {
+        "id": "460430",
+        "name": "The Letter - Horror Visual Novel",
+        "score": 8.415586,
+        "rank": 7
+      },
+      {
+        "id": "250620",
+        "name": "Among the Sleep - Enhanced Edition",
+        "score": 7.576291,
+        "rank": 8
+      },
+      {
+        "id": "932220",
+        "name": "IMMURE",
+        "score": 7.3880696,
+        "rank": 9
+      },
+      {
+        "id": "33680",
+        "name": "eversion",
+        "score": 7.1272764,
+        "rank": 10
+      }
+    ]
+  }
+}

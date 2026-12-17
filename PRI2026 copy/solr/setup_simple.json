@@ -1,0 +1,11 @@
+{
+  "name": "simple",
+  "core": "games_simple",
+  "description": "Baseline: lowercase-only analysis, search in name and Steam description, no boosts",
+  "params": {
+    "defType": "edismax",
+    "qf": "name description",
+    "fl": "id,name,score",
+    "rows": 10
+  }
+}

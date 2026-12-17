@@ -1,0 +1,35 @@
+{
+  "kappa": 0.8,
+  "pairs": 40,
+  "agreements": 36,
+  "disagreements": [
+    {
+      "need": "IN2",
+      "appid": "1923920",
+      "name": "Base Craft: Desolate Survival",
+      "pool": "1",
+      "judge": "0"
+    },
+    {
+      "need": "IN4",
+      "appid": "363330",
+      "name": "Mind Snares: Alice's Journey",
+      "pool": "1",
+      "judge": "0"
+    },
+    {
+      "need": "IN1",
+      "appid": "4492650",
+      "name": "Cozy Petchi Cats",
+      "pool": "1",
+      "judge": "0"
+    },
+    {
+      "need": "IN4",
+      "appid": "2302080",
+      "name": "Death of a Wish",
+      "pool": "1",
+      "judge": "0"
+    }
+  ]
+}

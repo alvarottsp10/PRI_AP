@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:08,000
+GameFinder: search Steam games by describing the experience you want.
+
+2
+00:00:08,000 --> 00:00:20,000
+IN1, relaxing games without combat. Query: “relaxing cozy peaceful no combat”.
+
+3
+00:00:20,000 --> 00:00:25,000
+Method: the final system, Solr (simple setup) and MiniLM semantic search fused with RRF.
+
+4
+00:00:25,000 --> 00:00:33,000
+Top results: Relaxing Simulator, COZY MOVING DAY, Cozy Home, all relevant.
+
+5
+00:00:33,000 --> 00:00:44,000
+Under each game: the part of the description closest to the query, so the match can be checked.
+
+6
+00:00:44,000 --> 00:00:52,000
+Same query with the boosted Solr setup (more fields, name weight ×3).
+
+7
+00:00:52,000 --> 00:01:08,000
+Cozy Desktop, Peace, Death! and Kingdom Of Peace rise: their names share one query word.
+
+8
+00:01:08,000 --> 00:01:28,000
+IN2, cooperative survival. Query: “co-op survival crafting base building friends”.
+
+9
+00:01:28,000 --> 00:01:35,000
+Method: semantic search on description passages (each game scored by its best passage).
+
+10
+00:01:35,000 --> 00:01:46,000
+Eden Crafters is first: its passage about online co-op matches the need.
+
+11
+00:01:46,000 --> 00:01:51,000
+Back to the final system (simple + dense fusion).
+
+12
+00:01:51,000 --> 00:02:00,000
+Base Craft, Rem Survival, DeadPoly: survival games with online co-op.
+
+13
+00:02:00,000 --> 00:02:23,000
+IN3, games set in feudal Japan. Query: “samurai feudal japan shogun ninja”.
+
+14
+00:02:23,000 --> 00:02:32,000
+Ninja Village, Sengoku, Sword of the Samurai: all set in feudal Japan.
+
+15
+00:02:32,000 --> 00:02:52,000
+IN4, good horror games for Linux. Query: “psychological horror atmosphere fear”.
+
+16
+00:02:52,000 --> 00:03:00,000
+Without filters, all 142,127 games are searched.
+
+17
+00:03:00,000 --> 00:03:11,000
+Filters: Linux, at least 100 reviews and 85% positive, for both Solr and semantic search.
+
+18
+00:03:11,000 --> 00:03:25,000
+2,250 games pass the filters: Fear the Spotlight, Layers of Fear (2016), IMMURE, Alien: Isolation.

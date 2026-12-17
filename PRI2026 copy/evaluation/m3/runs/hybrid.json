@@ -1,0 +1,510 @@
+{
+  "IN1": {
+    "query": "relaxing cozy peaceful no combat",
+    "fq": [],
+    "results": [
+      {
+        "id": "4244170",
+        "name": "Cozy Home",
+        "score": 0.03055037313432836,
+        "rank": 1
+      },
+      {
+        "id": "4538860",
+        "name": "COZY MOVING DAY",
+        "score": 0.02964254577157803,
+        "rank": 2
+      },
+      {
+        "id": "4851420",
+        "name": "Cozy Cleanup",
+        "score": 0.027650648360030512,
+        "rank": 3
+      },
+      {
+        "id": "2965380",
+        "name": "Relaxing Simulator",
+        "score": 0.027263007840342125,
+        "rank": 4
+      },
+      {
+        "id": "5240790",
+        "name": "Cozy and Tidy",
+        "score": 0.02564935064935065,
+        "rank": 5
+      },
+      {
+        "id": "4134110",
+        "name": "Cozy Holiday",
+        "score": 0.02390271176963936,
+        "rank": 6
+      },
+      {
+        "id": "3736040",
+        "name": "Cozy Farm",
+        "score": 0.021515326778484674,
+        "rank": 7
+      },
+      {
+        "id": "3513000",
+        "name": "Comfy Girl",
+        "score": 0.017718880285884454,
+        "rank": 8
+      },
+      {
+        "id": "3460950",
+        "name": "Pillow Fight",
+        "score": 0.01639344262295082,
+        "rank": 9
+      },
+      {
+        "id": "3159090",
+        "name": "Cozy Night",
+        "score": 0.016129032258064516,
+        "rank": 10
+      },
+      {
+        "id": "2991110",
+        "name": "Wilderless: Meadowfell",
+        "score": 0.015873015873015872,
+        "rank": 11
+      },
+      {
+        "id": "4428320",
+        "name": "Perfectdom",
+        "score": 0.015873015873015872,
+        "rank": 12
+      },
+      {
+        "id": "1156360",
+        "name": "Peaceful Days",
+        "score": 0.01579740729574917,
+        "rank": 13
+      },
+      {
+        "id": "4774600",
+        "name": "Farming Chillhood",
+        "score": 0.015625,
+        "rank": 14
+      },
+      {
+        "id": "2054740",
+        "name": "Cozy Time",
+        "score": 0.015384615384615385,
+        "rank": 15
+      },
+      {
+        "id": "4923700",
+        "name": "Tiny Desktop Birds",
+        "score": 0.015384615384615385,
+        "rank": 16
+      },
+      {
+        "id": "3881680",
+        "name": "Firefly Haven",
+        "score": 0.015151515151515152,
+        "rank": 17
+      },
+      {
+        "id": "5032660",
+        "name": "SSO : Stone Simulator Online",
+        "score": 0.015151515151515152,
+        "rank": 18
+      },
+      {
+        "id": "3157220",
+        "name": "Cozy Desktop: Relaxing Weather and Atmosphere",
+        "score": 0.014925373134328358,
+        "rank": 19
+      },
+      {
+        "id": "4492650",
+        "name": "Cozy Petchi Cats",
+        "score": 0.014705882352941176,
+        "rank": 20
+      }
+    ]
+  },
+  "IN2": {
+    "query": "co-op survival crafting base building friends",
+    "fq": [],
+    "results": [
+      {
+        "id": "1923920",
+        "name": "Base Craft: Desolate Survival",
+        "score": 0.03149801587301587,
+        "rank": 1
+      },
+      {
+        "id": "3236110",
+        "name": "Highrisers Couch Co-Op",
+        "score": 0.030834914611005692,
+        "rank": 2
+      },
+      {
+        "id": "4346450",
+        "name": "Stoned to Death",
+        "score": 0.028531243721117136,
+        "rank": 3
+      },
+      {
+        "id": "2570210",
+        "name": "Eden Crafters",
+        "score": 0.028021349599695006,
+        "rank": 4
+      },
+      {
+        "id": "1509800",
+        "name": "MAK: Survival",
+        "score": 0.02610218048702849,
+        "rank": 5
+      },
+      {
+        "id": "1621070",
+        "name": "DeadPoly",
+        "score": 0.0237879767291532,
+        "rank": 6
+      },
+      {
+        "id": "574180",
+        "name": "Rem Survival",
+        "score": 0.021294799885920715,
+        "rank": 7
+      },
+      {
+        "id": "659120",
+        "name": "Survive",
+        "score": 0.02072649572649573,
+        "rank": 8
+      },
+      {
+        "id": "1341210",
+        "name": "Afterinfection",
+        "score": 0.02061482820976492,
+        "rank": 9
+      },
+      {
+        "id": "325210",
+        "name": "Arctico",
+        "score": 0.020192307692307693,
+        "rank": 10
+      },
+      {
+        "id": "1360000",
+        "name": "The Infected",
+        "score": 0.018829561527581327,
+        "rank": 11
+      },
+      {
+        "id": "5019800",
+        "name": "System Arrival",
+        "score": 0.018268597761685317,
+        "rank": 12
+      },
+      {
+        "id": "1304090",
+        "name": "Cannibal Crossing",
+        "score": 0.017679127725856697,
+        "rank": 13
+      },
+      {
+        "id": "1140130",
+        "name": "Survival Vacancy",
+        "score": 0.01743396226415094,
+        "rank": 14
+      },
+      {
+        "id": "739720",
+        "name": "Penkura",
+        "score": 0.016348592019217935,
+        "rank": 15
+      },
+      {
+        "id": "3727820",
+        "name": "Dustward",
+        "score": 0.016129032258064516,
+        "rank": 16
+      },
+      {
+        "id": "1048280",
+        "name": "UNKNOWN REGION",
+        "score": 0.015625,
+        "rank": 17
+      },
+      {
+        "id": "1340360",
+        "name": "Polycalypse: Last bit of Hope",
+        "score": 0.015384615384615385,
+        "rank": 18
+      },
+      {
+        "id": "323880",
+        "name": "Seedling",
+        "score": 0.015151515151515152,
+        "rank": 19
+      },
+      {
+        "id": "671640",
+        "name": "Deadburg",
+        "score": 0.015151515151515152,
+        "rank": 20
+      }
+    ]
+  },
+  "IN3": {
+    "query": "samurai feudal japan shogun ninja",
+    "fq": [],
+    "results": [
+      {
+        "id": "1918520",
+        "name": "Ninja Village",
+        "score": 0.031754032258064516,
+        "rank": 1
+      },
+      {
+        "id": "73210",
+        "name": "Sengoku",
+        "score": 0.030621785881252923,
+        "rank": 2
+      },
+      {
+        "id": "1676090",
+        "name": "Destroy The Shogun",
+        "score": 0.027799227799227798,
+        "rank": 3
+      },
+      {
+        "id": "327950",
+        "name": "Sword of the Samurai",
+        "score": 0.02690501986276634,
+        "rank": 4
+      },
+      {
+        "id": "3846830",
+        "name": "Total War: SHOGUN 2 - Complete Edition",
+        "score": 0.025567754549556326,
+        "rank": 5
+      },
+      {
+        "id": "3906260",
+        "name": "Red Masked Ronin: Desires and Shadows",
+        "score": 0.02513105149552883,
+        "rank": 6
+      },
+      {
+        "id": "2701840",
+        "name": "Samurai Ninja Wars",
+        "score": 0.023639819434545024,
+        "rank": 7
+      },
+      {
+        "id": "2287100",
+        "name": "Paths of Fight: Samurai",
+        "score": 0.02353266888150609,
+        "rank": 8
+      },
+      {
+        "id": "2399640",
+        "name": "Samurai Kento",
+        "score": 0.023504273504273504,
+        "rank": 9
+      },
+      {
+        "id": "2502650",
+        "name": "Daisho: Survival of a Samurai",
+        "score": 0.023484848484848483,
+        "rank": 10
+      },
+      {
+        "id": "372150",
+        "name": "Yasai Ninja",
+        "score": 0.023449131513647643,
+        "rank": 11
+      },
+      {
+        "id": "1655920",
+        "name": "Shin Lotion Samurai",
+        "score": 0.023361976369495163,
+        "rank": 12
+      },
+      {
+        "id": "1074250",
+        "name": "Kunoichi",
+        "score": 0.021967626655455118,
+        "rank": 13
+      },
+      {
+        "id": "34330",
+        "name": "Total War: SHOGUN 2",
+        "score": 0.021584984358706986,
+        "rank": 14
+      },
+      {
+        "id": "1694500",
+        "name": "The Craft of the Samurai",
+        "score": 0.020177024840582466,
+        "rank": 15
+      },
+      {
+        "id": "809870",
+        "name": "Ninjin: Clash of Carrots",
+        "score": 0.019698422382986143,
+        "rank": 16
+      },
+      {
+        "id": "1952250",
+        "name": "SAMURAI MAIDEN",
+        "score": 0.01941022769690183,
+        "rank": 17
+      },
+      {
+        "id": "5495060",
+        "name": "Sengoku Fields of Empire",
+        "score": 0.019398293668612482,
+        "rank": 18
+      },
+      {
+        "id": "752850",
+        "name": "Choice of the Ninja",
+        "score": 0.019356460532931122,
+        "rank": 19
+      },
+      {
+        "id": "389160",
+        "name": "Shadow Ninja: Apocalypse",
+        "score": 0.019307832422586522,
+        "rank": 20
+      }
+    ]
+  },
+  "IN4": {
+    "query": "psychological horror atmosphere fear",
+    "fq": [
+      "linux:true",
+      "positive_ratio:[0.85 TO *]",
+      "total_reviews:[100 TO *]"
+    ],
+    "results": [
+      {
+        "id": "1959390",
+        "name": "Fear the Spotlight",
+        "score": 0.03225806451612903,
+        "rank": 1
+      },
+      {
+        "id": "391720",
+        "name": "Layers of Fear (2016)",
+        "score": 0.03131881575727918,
+        "rank": 2
+      },
+      {
+        "id": "214490",
+        "name": "Alien: Isolation",
+        "score": 0.031009615384615385,
+        "rank": 3
+      },
+      {
+        "id": "932220",
+        "name": "IMMURE",
+        "score": 0.029910714285714284,
+        "rank": 4
+      },
+      {
+        "id": "22120",
+        "name": "Penumbra: Black Plague Gold Edition",
+        "score": 0.029551337359792925,
+        "rank": 5
+      },
+      {
+        "id": "3676960",
+        "name": "THE LAST TRAIN: Baquedano",
+        "score": 0.027500922849760058,
+        "rank": 6
+      },
+      {
+        "id": "431700",
+        "name": "Age of Fear 3: The Legend",
+        "score": 0.025188536953242836,
+        "rank": 7
+      },
+      {
+        "id": "250620",
+        "name": "Among the Sleep - Enhanced Edition",
+        "score": 0.024108138238573024,
+        "rank": 8
+      },
+      {
+        "id": "1583850",
+        "name": "Asleep - Ato 1",
+        "score": 0.02408450704225352,
+        "rank": 9
+      },
+      {
+        "id": "1458690",
+        "name": "Mango",
+        "score": 0.02402186421173763,
+        "rank": 10
+      },
+      {
+        "id": "251270",
+        "name": "Corpse Party",
+        "score": 0.023132592401137242,
+        "rank": 11
+      },
+      {
+        "id": "1730360",
+        "name": "I'm on Observation Duty 4",
+        "score": 0.023026315789473686,
+        "rank": 12
+      },
+      {
+        "id": "460430",
+        "name": "The Letter - Horror Visual Novel",
+        "score": 0.02266081871345029,
+        "rank": 13
+      },
+      {
+        "id": "351480",
+        "name": "Age of Fear: The Undead King",
+        "score": 0.0225,
+        "rank": 14
+      },
+      {
+        "id": "1395230",
+        "name": "Almost My Floor: Prologue",
+        "score": 0.022281639928698752,
+        "rank": 15
+      },
+      {
+        "id": "238320",
+        "name": "Outlast",
+        "score": 0.02159779614325069,
+        "rank": 16
+      },
+      {
+        "id": "2846290",
+        "name": "Unspoken",
+        "score": 0.02102564102564103,
+        "rank": 17
+      },
+      {
+        "id": "2137700",
+        "name": "I'm on Observation Duty 6",
+        "score": 0.02088189588189588,
+        "rank": 18
+      },
+      {
+        "id": "1879950",
+        "name": "Psychroma",
+        "score": 0.02058174944870314,
+        "rank": 19
+      },
+      {
+        "id": "2189640",
+        "name": "Cannibal Abduction",
+        "score": 0.019984700707592274,
+        "rank": 20
+      }
+    ]
+  }
+}
